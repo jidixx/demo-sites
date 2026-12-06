@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-scale=1.0">
+    <title>Sen Sulu — Премиальный салон красоты в Усть-Каменогорске</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        graphite: '#121214',
+                        anthracite: '#1C1C20',
+                        champagne: '#E5C185',
+                        'champagne-dark': '#C9A66B',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #121214;
+            color: #FFFFFF;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        /* Custom smooth hover transitions */
+        .transition-smooth {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="bg-[#121214] text-white selection:bg-[#E5C185] selection:text-[#121214]">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#121214]/90 backdrop-blur-md border-b border-[#1C1C20]">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl md:text-3xl tracking-widest text-white uppercase">
+                Sen <span class="text-[#E5C185]">Sulu</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm tracking-wide text-gray-300">
+                <a href="#services" class="hover:text-[#E5C185] transition-smooth">Услуги</a>
+                <a href="#advantages" class="hover:text-[#E5C185] transition-smooth">Преимущества</a>
+                <a href="#quiz" class="hover:text-[#E5C185] transition-smooth">Запись</a>
+                <a href="#reviews" class="hover:text-[#E5C185] transition-smooth">Отзывы</a>
+            </nav>
+
+            <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20записаться%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer" 
+               class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 border border-[#E5C185] text-[#E5C185] text-xs uppercase tracking-widest hover:bg-[#E5C185] hover:text-[#121214] transition-smooth">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-[#E5C185] via-transparent to-transparent max-w-2xl mx-auto blur-3xl"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto text-center">
+            <p class="text-[#E5C185] uppercase tracking-[0.3em] text-xs md:text-sm mb-6">Пространство эстетики и стиля • Усть-Каменогорск</p>
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-light tracking-wide leading-tight mb-8">
+                Искусство подчеркивать <br><span class="italic text-[#E5C185]">вашу уникальность</span>
+            </h1>
+            <p class="text-gray-400 text-sm md:text-base max-w-xl mx-auto font-light leading-relaxed mb-10">
+                Премиальный сервис, безупречный вкус и забота о вашей внешности в самом сердце Усть-Каменогорска.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-[#E5C185] text-[#121214] text-xs uppercase tracking-widest font-medium hover:bg-[#C9A66B] transition-smooth">
+                    Выбрать услугу
+                </a>
+                <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20получить%20консультацию%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer" 
+                   class="w-full sm:w-auto px-8 py-4 border border-white/20 text-white text-xs uppercase tracking-widest hover:border-[#E5C185] hover:text-[#E5C185] transition-smooth">
+                    Связаться с нами
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Services -->
+    <section id="services" class="py-24 px-6 bg-[#121214]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-[#E5C185] uppercase tracking-[0.2em] text-xs mb-3">Направления</p>
+                <h2 class="font-serif text-3xl md:text-5xl font-light">Популярные услуги</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-[#1C1C20] p-8 flex flex-col justify-between border border-white/5 hover:border-[#E5C185]/40 transition-smooth group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light text-white group-hover:text-[#E5C185] transition-smooth">Уход и восстановление волос</h3>
+                            <span class="text-[#E5C185] text-sm font-medium">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Глубокая реконструкция, возвращение зеркального блеска, гладкости и здоровой плотности вашим локонам.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-[#E5C185]/50 text-[#E5C185] text-center text-xs uppercase tracking-widest hover:bg-[#E5C185] hover:text-[#121214] transition-smooth">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-[#1C1C20] p-8 flex flex-col justify-between border border-white/5 hover:border-[#E5C185]/40 transition-smooth group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light text-white group-hover:text-[#E5C185] transition-smooth">Сложное окрашивание</h3>
+                            <span class="text-[#E5C185] text-sm font-medium">от 25 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Техники Airtouch, Shatush и Balayage с сохранением качества волос и благородными переливами оттенков.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-[#E5C185]/50 text-[#E5C185] text-center text-xs uppercase tracking-widest hover:bg-[#E5C185] hover:text-[#121214] transition-smooth">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-[#1C1C20] p-8 flex flex-col justify-between border border-white/5 hover:border-[#E5C185]/40 transition-smooth group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light text-white group-hover:text-[#E5C185] transition-smooth">Маникюр с покрытием</h3>
+                            <span class="text-[#E5C185] text-sm font-medium">от 8 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Безупречный комбинированный маникюр, укрепление архитектуры ногтя и стойкое премиальное покрытие.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-[#E5C185]/50 text-[#E5C185] text-center text-xs uppercase tracking-widest hover:bg-[#E5C185] hover:text-[#121214] transition-smooth">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-[#1C1C20] p-8 flex flex-col justify-between border border-white/5 hover:border-[#E5C185]/40 transition-smooth group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light text-white group-hover:text-[#E5C185] transition-smooth">Педикюр смарт/эстетика</h3>
+                            <span class="text-[#E5C185] text-sm font-medium">от 9 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Профессиональный уход за стопами и ногтями, дарящий абсолютную легкость и ухоженный вид вашим ногам.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-[#E5C185]/50 text-[#E5C185] text-center text-xs uppercase tracking-widest hover:bg-[#E5C185] hover:text-[#121214] transition-smooth">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-[#1C1C20] p-8 flex flex-col justify-between border border-white/5 hover:border-[#E5C185]/40 transition-smooth group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light text-white group-hover:text-[#E5C185] transition-smooth">Архитектура бровей и ламинирование</h3>
+                            <span class="text-[#E5C185] text-sm font-medium">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Моделирование формы, гармоничный подбор оттенка и долговременная укладка для выразительного взгляда.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-[#E5C185]/50 text-[#E5C185] text-center text-xs uppercase tracking-widest hover:bg-[#E5C185] hover:text-[#121214] transition-smooth">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-[#1C1C20] p-8 flex flex-col justify-between border border-white/5 hover:border-[#E5C185]/40 transition-smooth group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light text-white group-hover:text-[#E5C185] transition-smooth">Уходовая косметология лица</h3>
+                            <span class="text-[#E5C185] text-sm font-medium">от 15 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Программы глубокого очищения, питания и омоложения кожи на сертифицированных препаратах класса люкс.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-[#E5C185]/50 text-[#E5C185] text-center text-xs uppercase tracking-widest hover:bg-[#E5C185] hover:text-[#121214] transition-smooth">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Block -->
+    <section id="advantages" class="py-24 px-6 bg-[#1C1C20]/50 border-y border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-[#E5C185] uppercase tracking-[0.2em] text-xs mb-3">Стандарты качества</p>
+                <h2 class="font-serif text-3xl md:text-5xl font-light">Почему выбирают нас</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Fact 1 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5">
+                    <span class="text-[#E5C185] font-serif text-4xl block mb-4">01</span>
+                    <h3 class="font-serif text-xl mb-3 text-white">Безупречная стерильность</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Медицинские стандарты дезинфекции и стерилизации инструментов. Одноразовые расходные материалы для каждого гостя.
+                    </p>
+                </div>
+
+                <!-- Fact 2 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5">
+                    <span class="text-[#E5C185] font-serif text-4xl block mb-4">02</span>
+                    <h3 class="font-serif text-xl mb-3 text-white">Премиум-материалы</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Работаем исключительно с проверенными мировыми брендами люкс-сегмента, гарантирующими стойкий и безопасный результат.
+                    </p>
+                </div>
+
+                <!-- Fact 3 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5">
+                    <span class="text-[#E5C185] font-serif text-4xl block mb-4">03</span>
+                    <h3 class="font-serif text-xl mb-3 text-white">Индивидуальный подбор</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Наши мастера учитывают анатомические особенности, тип кожи и волос, создавая гармоничный и естественный образ.
+                    </p>
+                </div>
+
+                <!-- Fact 4 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5">
+                    <span class="text-[#E5C185] font-serif text-4xl block mb-4">04</span>
+                    <h3 class="font-serif text-xl mb-3 text-white">Удобная оплата</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Принимаем безналичный расчет, а также доступны сервисы Kaspi QR и Kaspi Red для вашего максимального комфорта.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quick Booking Block -->
+    <section id="quiz" class="py-24 px-6 bg-[#121214]">
+        <div class="max-w-3xl mx-auto bg-[#1C1C20] p-8 md:p-12 border border-[#E5C185]/20 text-center">
+            <p class="text-[#E5C185] uppercase tracking-[0.2em] text-xs mb-3">Персональный подбор</p>
+            <h2 class="font-serif text-3xl md:text-4xl font-light mb-4">Быстрый подбор и запись</h2>
+            <p class="text-gray-400 text-sm font-light mb-8 max-w-lg mx-auto">
+                Выберите интересующее вас направление, и мы подберем удобное время визита в WhatsApp.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
+                <button type="button" onclick="selectCategory('Волосы')" id="btn-Волосы" class="category-btn py-4 px-3 border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-[#E5C185] hover:text-[#E5C185] transition-smooth">
+                    Волосы
+                </button>
+                <button type="button" onclick="selectCategory('Ногти')" id="btn-Ногти" class="category-btn py-4 px-3 border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-[#E5C185] hover:text-[#E5C185] transition-smooth">
+                    Ногти
+                </button>
+                <button type="button" onclick="selectCategory('Ресницы и брови')" id="btn-Ресницы и брови" class="category-btn py-4 px-3 border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-[#E5C185] hover:text-[#E5C185] transition-smooth">
+                    Ресницы и брови
+                </button>
+                <button type="button" onclick="selectCategory('Косметология')" id="btn-Косметология" class="category-btn py-4 px-3 border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-[#E5C185] hover:text-[#E5C185] transition-smooth">
+                    Косметология
+                </button>
+            </div>
+
+            <a id="whatsapp-link" href="https://wa.me/77777082622?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" rel="noopener noreferrer"
+               class="inline-block w-full sm:w-auto px-10 py-4 bg-[#E5C185] text-[#121214] text-xs uppercase tracking-widest font-medium hover:bg-[#C9A66B] transition-smooth">
+                Узнать свободные окошки в WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Reviews Block -->
+    <section id="reviews" class="py-24 px-6 bg-[#1C1C20]/30 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-[#E5C185] uppercase tracking-[0.2em] text-xs mb-3">Мнения гостей</p>
+                <h2 class="font-serif text-3xl md:text-5xl font-light">Отзывы</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed italic mb-6">
+                        «Потрясающее место в Усть-Каменогорске! Делала сложное окрашивание у мастера — результат превзошел все ожидания. Волосы живые, блестящие, цвет благородный. Атмосфера салона очень умиротворяющая.»
+                    </p>
+                    <div>
+                        <p class="font-serif text-lg text-white">Алия Смагулова</p>
+                        <p class="text-xs text-[#E5C185] tracking-wider uppercase">Окрашивание волос</p>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed italic mb-6">
+                        «Очень щепетильный подход к стерильности, для меня это всегда на первом месте. Маникюр держится идеально больше трех недель без сколов. Сервис на высоте, угощают вкусным кофе.»
+                    </p>
+                    <div>
+                        <p class="font-serif text-lg text-white">Екатерина Петрова</p>
+                        <p class="text-xs text-[#E5C185] tracking-wider uppercase">Маникюр</p>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed italic mb-6">
+                        «Регулярно хожу на брови и уходовые процедуры. Очень нравится эстетика студии и профессионализм мастеров. Никакой спешки, всё внимание только вам. Спасибо Sen Sulu за качество!»
+                    </p>
+                    <div>
+                        <p class="font-serif text-lg text-white">Динара Каримова</p>
+                        <p class="text-xs text-[#E5C185] tracking-wider uppercase">Брови и косметология</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#121214] border-t border-white/10 py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+            <div>
+                <a href="#" class="font-serif text-2xl tracking-widest text-white uppercase inline-block mb-2">
+                    Sen <span class="text-[#E5C185]">Sulu</span>
+                </a>
+                <p class="text-gray-500 text-xs tracking-widest uppercase">ust-kamenogorsk</p>
+            </div>
+
+            <div class="text-gray-400 text-xs font-light tracking-wide">
+                Премиальное бьюти-пространство. Все права защищены.
+            </div>
+
+            <div>
+                <a href="https://wa.me/77777082622?text=Здравствуйте!%20Хочу%20записаться%20в%20«Sen%20Sulu»" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center px-6 py-3 bg-[#E5C185] text-[#121214] text-xs uppercase tracking-widest font-medium hover:bg-[#C9A66B] transition-smooth">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Script for Quick Booking -->
+    <script>
+        let selectedCategoryName = '';
+
+        function selectCategory(category) {
+            selectedCategoryName = category;
+            
+            // Remove active styles from all buttons
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('border-[#E5C185]', 'text-[#E5C185]', 'bg-[#121214]');
+            });
+
+            // Add active style to selected button
+            const activeBtn = document.getElementById('btn-' + category);
+            if (activeBtn) {
+                activeBtn.classList.add('border-[#E5C185]', 'text-[#E5C185]', 'bg-[#121214]');
+            }
+
+            // Update WhatsApp link
+            const link = document.getElementById('whatsapp-link');
+            const encodedText = encodeURIComponent(`Здравствуйте! Хочу узнать свободные окошки по направлению: «${category}» в Sen Sulu.`);
+            link.href = `https://wa.me/77777082622?text=${encodedText}`;
+        }
+    </script>
+</body>
+</html>
