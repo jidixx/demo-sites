@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жасмин — Пространство красоты в Усть-Каменогорске</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css25?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        spa: {
+                            bg: '#F4F5F0',
+                            card: '#EBECE6',
+                            sage: '#4A6B5D',
+                            sageDark: '#3A554A',
+                            dark: '#2C3531',
+                            muted: '#6B726E',
+                            border: '#D8DBD0'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F4F5F0;
+            color: #2C3531;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+<body class="selection:bg-spa-sage selection:text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#F4F5F0]/90 backdrop-blur-md border-b border-spa-border">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-3xl font-semibold tracking-wide text-spa-dark">
+                Жасмин
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-spa-muted">
+                <a href="#services" class="hover:text-spa-sage transition-colors duration-300">Услуги</a>
+                <a href="#about" class="hover:text-spa-sage transition-colors duration-300">О нас</a>
+                <a href="#quiz" class="hover:text-spa-sage transition-colors duration-300">Запись</a>
+                <a href="#reviews" class="hover:text-spa-sage transition-colors duration-300">Отзывы</a>
+            </div>
+            <a href="https://wa.me/77054999047?text=Здравствуйте!%20Хочу%20записаться%20в%20«Жасмин»" target="_blank" class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 border border-spa-sage text-spa-sage rounded-full text-sm font-medium hover:bg-spa-sage hover:text-white transition-all duration-300">
+                Связаться
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-44 md:pb-32 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block py-1 px-4 rounded-full bg-spa-card text-spa-sage text-xs tracking-widest uppercase mb-6 font-medium">
+                Пространство красоты и ухода • ust-kamenogorsk
+            </span>
+            <h1 class="font-serif text-5xl md:text-7xl font-medium tracking-tight text-spa-dark mb-8 leading-[1.1]">
+                Естественная гармония <br class="hidden md:inline">и безупречный стиль
+            </h1>
+            <p class="max-w-2xl mx-auto text-spa-muted text-lg md:text-xl font-light mb-12 leading-relaxed">
+                Позвольте себе расслабиться в атмосфере скандинавского спа. Мы подчеркнем вашу индивидуальность с помощью премиальных процедур и заботливого сервиса.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-spa-sage text-white rounded-full text-sm font-medium tracking-wide hover:bg-spa-sageDark transition-all duration-300 shadow-sm">
+                    Выбрать услугу
+                </a>
+                <a href="#quiz" class="w-full sm:w-auto px-8 py-4 border border-spa-border text-spa-dark rounded-full text-sm font-medium tracking-wide hover:border-spa-sage transition-all duration-300">
+                    Быстрый подбор
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Services -->
+    <section id="services" class="py-20 px-6 bg-white/50 border-y border-spa-border">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-medium text-spa-dark mb-4">Популярные услуги</h2>
+                <p class="text-spa-muted font-light">Каждое направление создано для того, чтобы вы чувствовали себя уверенно и превосходно.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-[#F4F5F0] p-8 rounded-2xl border border-spa-border flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                    <div>
+                        <span class="text-xs uppercase tracking-wider text-spa-sage font-medium">Волосы</span>
+                        <h3 class="font-serif text-2xl font-medium text-spa-dark mt-2 mb-3">Уход и восстановление волос</h3>
+                        <p class="text-spa-muted text-sm font-light mb-6 leading-relaxed">Глубокое питание, возвращение зеркального блеска, плотности и здорового сияния прядям.</p>
+                    </div>
+                    <div class="pt-6 border-t border-spa-border flex items-center justify-between">
+                        <span class="font-serif text-xl font-medium text-spa-dark">от 6 000 ₸</span>
+                        <a href="https://wa.me/77054999047?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Жасмин»" target="_blank" class="px-4 py-2 bg-spa-sage text-white text-xs font-medium rounded-full hover:bg-spa-sageDark transition-colors">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-[#F4F5F0] p-8 rounded-2xl border border-spa-border flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                    <div>
+                        <span class="text-xs uppercase tracking-wider text-spa-sage font-medium">Ногти</span>
+                        <h3 class="font-serif text-2xl font-medium text-spa-dark mt-2 mb-3">Премиальный маникюр</h3>
+                        <p class="text-spa-muted text-sm font-light mb-6 leading-relaxed">Безупречная обработка кутикулы, укрепление ногтевой пластины и эстетичное покрытие.</p>
+                    </div>
+                    <div class="pt-6 border-t border-spa-border flex items-center justify-between">
+                        <span class="font-serif text-xl font-medium text-spa-dark">от 6 000 ₸</span>
+                        <a href="https://wa.me/77054999047?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Жасмин»" target="_blank" class="px-4 py-2 bg-spa-sage text-white text-xs font-medium rounded-full hover:bg-spa-sageDark transition-colors">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-[#F4F5F0] p-8 rounded-2xl border border-spa-border flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                    <div>
+                        <span class="text-xs uppercase tracking-wider text-spa-sage font-medium">Взгляд</span>
+                        <h3 class="font-serif text-2xl font-medium text-spa-dark mt-2 mb-3">Ламинирование ресниц</h3>
+                        <p class="text-spa-muted text-sm font-light mb-6 leading-relaxed">Естественный изгиб, уплотнение волосков и насыщение цветом для выразительного взгляда.</p>
+                    </div>
+                    <div class="pt-6 border-t border-spa-border flex items-center justify-between">
+                        <span class="font-serif text-xl font-medium text-spa-dark">от 6 000 ₸</span>
+                        <a href="https://wa.me/77054999047?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Жасмин»" target="_blank" class="px-4 py-2 bg-spa-sage text-white text-xs font-medium rounded-full hover:bg-spa-sageDark transition-colors">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-[#F4F5F0] p-8 rounded-2xl border border-spa-border flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                    <div>
+                        <span class="text-xs uppercase tracking-wider text-spa-sage font-medium">Брови</span>
+                        <h3 class="font-serif text-2xl font-medium text-spa-dark mt-2 mb-3">Архитектура бровей</h3>
+                        <p class="text-spa-muted text-sm font-light mb-6 leading-relaxed">Моделирование идеальной формы, гармоничное окрашивание и долговременная укладка.</p>
+                    </div>
+                    <div class="pt-6 border-t border-spa-border flex items-center justify-between">
+                        <span class="font-serif text-xl font-medium text-spa-dark">от 6 000 ₸</span>
+                        <a href="https://wa.me/77054999047?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Жасмин»" target="_blank" class="px-4 py-2 bg-spa-sage text-white text-xs font-medium rounded-full hover:bg-spa-sageDark transition-colors">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-[#F4F5F0] p-8 rounded-2xl border border-spa-border flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                    <div>
+                        <span class="text-xs uppercase tracking-wider text-spa-sage font-medium">Лицо</span>
+                        <h3 class="font-serif text-2xl font-medium text-spa-dark mt-2 mb-3">Уходовая косметология</h3>
+                        <p class="text-spa-muted text-sm font-light mb-6 leading-relaxed">Профессиональные программы очищения, глубокого увлажнения и лифтинга кожи лица.</p>
+                    </div>
+                    <div class="pt-6 border-t border-spa-border flex items-center justify-between">
+                        <span class="font-serif text-xl font-medium text-spa-dark">от 12 000 ₸</span>
+                        <a href="https://wa.me/77054999047?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Жасмин»" target="_blank" class="px-4 py-2 bg-spa-sage text-white text-xs font-medium rounded-full hover:bg-spa-sageDark transition-colors">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-[#F4F5F0] p-8 rounded-2xl border border-spa-border flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                    <div>
+                        <span class="text-xs uppercase tracking-wider text-spa-sage font-medium">Комплекс</span>
+                        <h3 class="font-serif text-2xl font-medium text-spa-dark mt-2 mb-3">СПА-день в «Жасмин»</h3>
+                        <p class="text-spa-muted text-sm font-light mb-6 leading-relaxed">Гармоничное сочетание уходов за волосами, лицом и телом для полного восстановления сил.</p>
+                    </div>
+                    <div class="pt-6 border-t border-spa-border flex items-center justify-between">
+                        <span class="font-serif text-xl font-medium text-spa-dark">от 12 000 ₸</span>
+                        <a href="https://wa.me/77054999047?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Жасмин»" target="_blank" class="px-4 py-2 bg-spa-sage text-white text-xs font-medium rounded-full hover:bg-spa-sageDark transition-colors">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-medium text-spa-dark mb-4">Почему выбирают нас</h2>
+                <p class="text-spa-muted font-light">Мы создали пространство, где каждая деталь продумана для вашего комфорта и безопасности.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white/60 p-8 rounded-2xl border border-spa-border">
+                    <div class="w-12 h-12 rounded-full bg-spa-card flex items-center justify-center text-spa-sage mb-6 font-serif text-xl font-semibold">01</div>
+                    <h3 class="font-serif text-xl font-medium text-spa-dark mb-2">Строгая стерильность</h3>
+                    <p class="text-spa-muted text-sm font-light leading-relaxed">Медицинские стандарты обработки инструментов, крафт-пакеты открываются при вас.</p>
+                </div>
+                <div class="bg-white/60 p-8 rounded-2xl border border-spa-border">
+                    <div class="w-12 h-12 rounded-full bg-spa-card flex items-center justify-center text-spa-sage mb-6 font-serif text-xl font-semibold">02</div>
+                    <h3 class="font-serif text-xl font-medium text-spa-dark mb-2">Премиум-материалы</h3>
+                    <p class="text-spa-muted text-sm font-light leading-relaxed">Работаем только с сертифицированными брендами косметики и расходников люкс-класса.</p>
+                </div>
+                <div class="bg-white/60 p-8 rounded-2xl border border-spa-border">
+                    <div class="w-12 h-12 rounded-full bg-spa-card flex items-center justify-center text-spa-sage mb-6 font-serif text-xl font-semibold">03</div>
+                    <h3 class="font-serif text-xl font-medium text-spa-dark mb-2">Индивидуальный подбор</h3>
+                    <p class="text-spa-muted text-sm font-light leading-relaxed">Тщательный анализ ваших потребностей и особенностей перед каждой процедурой.</p>
+                </div>
+                <div class="bg-white/60 p-8 rounded-2xl border border-spa-border">
+                    <div class="w-12 h-12 rounded-full bg-spa-card flex items-center justify-center text-spa-sage mb-6 font-serif text-xl font-semibold">04</div>
+                    <h3 class="font-serif text-xl font-medium text-spa-dark mb-2">Удобная оплата</h3>
+                    <p class="text-spa-muted text-sm font-light leading-relaxed">Быстрый расчет через Kaspi QR, а также возможность покупки услуг в рассрочку Kaspi Red.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Booking / Quiz Block -->
+    <section id="quiz" class="py-20 px-6 bg-white/50 border-y border-spa-border">
+        <div class="max-w-4xl mx-auto bg-[#F4F5F0] border border-spa-border rounded-3xl p-8 md:p-12 shadow-sm">
+            <div class="text-center max-w-xl mx-auto mb-10">
+                <h2 class="font-serif text-3xl md:text-4xl font-medium text-spa-dark mb-3">Быстрый подбор и запись</h2>
+                <p class="text-spa-muted text-sm font-light">Выберите интересующее направление, и мы сразу предложим вам свободное время для визита.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Волосы" class="peer sr-only" checked>
+                    <div class="p-4 text-center rounded-2xl border border-spa-border bg-white text-sm font-medium text-spa-dark peer-checked:border-spa-sage peer-checked:bg-spa-sage peer-checked:text-white transition-all">
+                        Волосы
+                    </div>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Ногти" class="peer sr-only">
+                    <div class="p-4 text-center rounded-2xl border border-spa-border bg-white text-sm font-medium text-spa-dark peer-checked:border-spa-sage peer-checked:bg-spa-sage peer-checked:text-white transition-all">
+                        Ногти
+                    </div>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Ресницы и брови" class="peer sr-only">
+                    <div class="p-4 text-center rounded-2xl border border-spa-border bg-white text-sm font-medium text-spa-dark peer-checked:border-spa-sage peer-checked:bg-spa-sage peer-checked:text-white transition-all">
+                        Брови и ресницы
+                    </div>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Косметология" class="peer sr-only">
+                    <div class="p-4 text-center rounded-2xl border border-spa-border bg-white text-sm font-medium text-spa-dark peer-checked:border-spa-sage peer-checked:bg-spa-sage peer-checked:text-white transition-all">
+                        Косметология
+                    </div>
+                </label>
+            </div>
+
+            <div class="text-center">
+                <a id="quizButton" href="https://wa.me/77054999047?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-spa-sage text-white rounded-full text-sm font-medium tracking-wide hover:bg-spa-sageDark transition-all duration-300">
+                    Узнать свободные окошки в WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-medium text-spa-dark mb-4">Отзывы гостей</h2>
+                <p class="text-spa-muted font-light">Нам доверяют самое ценное — свою красоту и комфорт.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white/60 p-8 rounded-2xl border border-spa-border flex flex-col justify-between">
+                    <p class="text-spa-dark text-sm font-light leading-relaxed mb-6">
+                        «Потрясающее место в Усть-Каменогорске. Атмосфера настоящего спа с первых минут. Делала уход для волос, результат превзошел все ожидания — волосы живые и гладкие!»
+                    </p>
+                    <div class="flex items-center justify-between border-t border-spa-border pt-4">
+                        <span class="font-serif text-base font-medium text-spa-dark">Алия С.</span>
+                        <span class="text-xs text-spa-muted">Постоянный гость</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white/60 p-8 rounded-2xl border border-spa-border flex flex-col justify-between">
+                    <p class="text-spa-dark text-sm font-light leading-relaxed mb-6">
+                        «Очень чистый и уютный салон. Маникюр держится идеально, материалы качественные. Отдельное спасибо за удобство оплаты через Kaspi Red, это огромный плюс.»
+                    </p>
+                    <div class="flex items-center justify-between border-t border-spa-border pt-4">
+                        <span class="font-serif text-base font-medium text-spa-dark">Екатерина М.</span>
+                        <span class="text-xs text-spa-muted">Постоянный гость</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white/60 p-8 rounded-2xl border border-spa-border flex flex-col justify-between">
+                    <p class="text-spa-dark text-sm font-light leading-relaxed mb-6">
+                        «Делала архитектуру бровей и ламинирование ресниц. Мастер учла все пожелания, форма идеальная. Очень вежливый персонал и невероятно расслабляющая обстановка.»
+                    </p>
+                    <div class="flex items-center justify-between border-t border-spa-border pt-4">
+                        <span class="font-serif text-base font-medium text-spa-dark">Динара К.</span>
+                        <span class="text-xs text-spa-muted">Постоянный гость</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white/80 border-t border-spa-border py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+            <div>
+                <a href="#" class="font-serif text-3xl font-semibold tracking-wide text-spa-dark block mb-2">
+                    Жасмин
+                </a>
+                <p class="text-spa-muted text-sm font-light">
+                    Пространство эстетики и ухода • ust-kamenogorsk
+                </p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+                <span class="text-sm text-spa-muted">Готовы преобразиться?</span>
+                <a href="https://wa.me/77054999047?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" class="px-6 py-3 bg-spa-sage text-white rounded-full text-sm font-medium hover:bg-spa-sageDark transition-all duration-300">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-12 pt-6 border-t border-spa-border text-center text-xs text-spa-muted">
+            © 2024 Салон красоты «Жасмин». Все права защищены.
+        </div>
+    </footer>
+
+    <!-- Interactive script for dynamic WhatsApp link update based on selected category -->
+    <script>
+        const radioButtons = document.querySelectorAll('input[name="direction"]');
+        const quizButton = document.getElementById('quizButton');
+
+        radioButtons.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                const direction = e.target.value;
+                const encodedText = encodeURIComponent(`Здравствуйте! Хочу узнать подробнее про направление «${direction}» и записаться.`);
+                quizButton.href = `https://wa.me/77054999047?text=${encodedText}`;
+            });
+        });
+    </script>
+</body>
+</html>
