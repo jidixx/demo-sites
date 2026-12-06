@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алина — Премиум бьюти-пространство в Усть-Каменогорске</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css25?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        graphite: '#121214',
+                        anthracite: '#1C1C20',
+                        champagne: '#E5C185',
+                        'champagne-light': '#F4D8A3',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #121214;
+            color: #FFFFFF;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Убираем любые мигающие анимации, оставляем только плавные переходы */
+        .smooth-transition {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="bg-graphite text-white antialiased selection:bg-champagne selection:text-graphite">
+
+    <!-- Навигация -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-graphite/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl tracking-wider text-champagne">Алина</a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm tracking-wide text-gray-300">
+                <a href="#services" class="hover:text-champagne smooth-transition">Услуги</a>
+                <a href="#advantages" class="hover:text-champagne smooth-transition">Преимущества</a>
+                <a href="#quiz" class="hover:text-champagne smooth-transition">Запись</a>
+                <a href="#reviews" class="hover:text-champagne smooth-transition">Отзывы</a>
+            </nav>
+
+            <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20записаться%20в%20«Алина»" target="_blank" rel="noopener noreferrer" 
+               class="hidden sm:inline-flex items-center px-5 py-2.5 rounded-full border border-champagne text-champagne text-xs uppercase tracking-widest hover:bg-champagne hover:text-graphite smooth-transition">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Фоновые мягкие градиенты без анимаций -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-champagne/5 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 py-20 text-center relative z-10">
+            <span class="text-champagne text-xs uppercase tracking-[0.3em] block mb-6">Премиум бьюти-пространство • Усть-Каменогорск</span>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-tight mb-8 tracking-wide">
+                Искусство вашей <br><span class="italic text-champagne">безупречности</span>
+            </h1>
+            <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto font-light leading-relaxed mb-12">
+                Пространство эстетики и высокого сервиса. Авторские методики, абсолютная безопасность и подчеркнутая индивидуальность каждого образа.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-champagne text-graphite text-xs uppercase tracking-widest font-medium hover:bg-champagne-light smooth-transition text-center">
+                    Выбрать услугу
+                </a>
+                <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20проконсультироваться%20со%20специалистом." target="_blank" rel="noopener noreferrer" 
+                   class="w-full sm:w-auto px-8 py-4 border border-white/20 text-white text-xs uppercase tracking-widest font-medium hover:border-champagne hover:text-champagne smooth-transition text-center">
+                    Консультация в WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные услуги -->
+    <section id="services" class="py-24 bg-graphite border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.2em] block mb-3">Направления</span>
+                <h2 class="font-serif text-3xl sm:text-4xl">Популярные услуги</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Карточка 1 -->
+                <div class="bg-anthracite p-8 rounded-2xl border border-white/5 flex flex-col justify-between hover:border-champagne/40 smooth-transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-xl text-white">Уход за волосами</h3>
+                            <span class="text-champagne font-semibold text-sm">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Глубокое восстановление, реконструкция и придание зеркального блеска вашим локонам на премиальных составах.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Алина»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest text-gray-300 hover:border-champagne hover:text-champagne smooth-transition">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="bg-anthracite p-8 rounded-2xl border border-white/5 flex flex-col justify-between hover:border-champagne/40 smooth-transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-xl text-white">Маникюр и педикюр</h3>
+                            <span class="text-champagne font-semibold text-sm">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Безупречный комбинированный маникюр, укрепление ногтевой пластины и стойкое покрытие с идеальным бликом.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Алина»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest text-gray-300 hover:border-champagne hover:text-champagne smooth-transition">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="bg-anthracite p-8 rounded-2xl border border-white/5 flex flex-col justify-between hover:border-champagne/40 smooth-transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-xl text-white">Оформление бровей</h3>
+                            <span class="text-champagne font-semibold text-sm">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Архитектура, профессиональное окрашивание и долговременная укладка для выразительного и гармоничного взгляда.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Алина»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest text-gray-300 hover:border-champagne hover:text-champagne smooth-transition">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="bg-anthracite p-8 rounded-2xl border border-white/5 flex flex-col justify-between hover:border-champagne/40 smooth-transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-xl text-white">Наращивание ресниц</h3>
+                            <span class="text-champagne font-semibold text-sm">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Индивидуальное моделирование объема, изгиба и длины с учетом анатомических особенностей ваших глаз.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Алина»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest text-gray-300 hover:border-champagne hover:text-champagne smooth-transition">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="bg-anthracite p-8 rounded-2xl border border-white/5 flex flex-col justify-between hover:border-champagne/40 smooth-transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-xl text-white">Уход за лицом</h3>
+                            <span class="text-champagne font-semibold text-sm">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Профессиональные уходовые программы, направленные на глубокое увлажнение, лифтинг и сияние кожи.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Алина»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest text-gray-300 hover:border-champagne hover:text-champagne smooth-transition">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="bg-anthracite p-8 rounded-2xl border border-white/5 flex flex-col justify-between hover:border-champagne/40 smooth-transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-xl text-white">Сложное окрашивание</h3>
+                            <span class="text-champagne font-semibold text-sm">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                            Современные щадящие техники (айртач, шатуш, мелирование), сохраняющие здоровье и мягкость волос.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Алина»" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest text-gray-300 hover:border-champagne hover:text-champagne smooth-transition">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Почему выбирают нас -->
+    <section id="advantages" class="py-24 bg-anthracite/50 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.2em] block mb-3">Стандарты качества</span>
+                <h2 class="font-serif text-3xl sm:text-4xl">Почему выбирают нас</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <div class="bg-graphite p-8 rounded-2xl border border-white/5">
+                    <div class="text-champagne font-serif text-2xl mb-4">01</div>
+                    <h3 class="font-serif text-lg mb-3">Стерильность 100%</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Медицинская стерилизация инструментов, крафт-пакеты вскрываются исключительно при вас, одноразовые расходные материалы.
+                    </p>
+                </div>
+
+                <div class="bg-graphite p-8 rounded-2xl border border-white/5">
+                    <div class="text-champagne font-serif text-2xl mb-4">02</div>
+                    <h3 class="font-serif text-lg mb-3">Премиум-материалы</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Работаем с проверенными люкс-брендами косметики и составов из Европы, Японии и США без компромиссов в качестве.
+                    </p>
+                </div>
+
+                <div class="bg-graphite p-8 rounded-2xl border border-white/5">
+                    <div class="text-champagne font-serif text-2xl mb-4">03</div>
+                    <h3 class="font-serif text-lg mb-3">Индивидуальный подход</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Детальная консультация перед процедурой, подбор ухода и оттенков с учетом особенностей вашей внешности и стиля.
+                    </p>
+                </div>
+
+                <div class="bg-graphite p-8 rounded-2xl border border-white/5">
+                    <div class="text-champagne font-serif text-2xl mb-4">04</div>
+                    <h3 class="font-serif text-lg mb-3">Удобная оплата</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Для вашего комфорта доступны безналичный расчет, быстрый перевод через Kaspi QR, а также рассрочка Kaspi Red.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Быстрый подбор и запись -->
+    <section id="quiz" class="py-24 bg-graphite border-t border-white/5">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="bg-anthracite p-8 sm:p-12 rounded-3xl border border-white/10 text-center">
+                <span class="text-champagne text-xs uppercase tracking-[0.2em] block mb-3">Интерактив</span>
+                <h2 class="font-serif text-3xl mb-4">Быстрый подбор и запись</h2>
+                <p class="text-gray-400 text-sm font-light mb-8 max-w-lg mx-auto">
+                    Выберите интересующее направление, и мы моментально подберем для вас удобное время в WhatsApp.
+                </p>
+
+                <!-- Выбор направления -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Волосы" class="peer sr-only" checked>
+                        <div class="py-3 px-4 bg-graphite border border-white/10 rounded-xl text-xs uppercase tracking-wider text-gray-300 peer-checked:border-champagne peer-checked:text-champagne peer-checked:bg-champagne/5 smooth-transition text-center">
+                            Волосы
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Ногти" class="peer sr-only">
+                        <div class="py-3 px-4 bg-graphite border border-white/10 rounded-xl text-xs uppercase tracking-wider text-gray-300 peer-checked:border-champagne peer-checked:text-champagne peer-checked:bg-champagne/5 smooth-transition text-center">
+                            Ногти
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Ресницы и брови" class="peer sr-only">
+                        <div class="py-3 px-4 bg-graphite border border-white/10 rounded-xl text-xs uppercase tracking-wider text-gray-300 peer-checked:border-champagne peer-checked:text-champagne peer-checked:bg-champagne/5 smooth-transition text-center">
+                            Ресницы и брови
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Косметология" class="peer sr-only">
+                        <div class="py-3 px-4 bg-graphite border border-white/10 rounded-xl text-xs uppercase tracking-wider text-gray-300 peer-checked:border-champagne peer-checked:text-champagne peer-checked:bg-champagne/5 smooth-transition text-center">
+                            Косметология
+                        </div>
+                    </label>
+                </div>
+
+                <button id="whatsapp-btn" onclick="openWhatsApp()" class="w-full sm:w-auto px-10 py-4 bg-champagne text-graphite text-xs uppercase tracking-widest font-medium hover:bg-champagne-light smooth-transition">
+                    Узнать свободные окошки в WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="py-24 bg-anthracite/50 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.2em] block mb-3">Реальные истории</span>
+                <h2 class="font-serif text-3xl sm:text-4xl">Что говорят наши гости</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="bg-graphite p-8 rounded-2xl border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed mb-8">
+                        «Потрясающее место в Усть-Каменогорске! Атмосфера роскоши с первых минут. Делала уход за волосами и осталась в абсолютном восторге — волосы живые, блестящие, сервис на высоте.»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-base text-white">Динара С.</h4>
+                        <span class="text-xs text-champagne">Услуга: Уход за волосами</span>
+                    </div>
+                </div>
+
+                <div class="bg-graphite p-8 rounded-2xl border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed mb-8">
+                        «Очень долго искала своего мастера по маникюру. В «Алине» идеальная чистота, стерильность и невероятно аккуратная работа. Покрытие держится отлично без сколов.»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-base text-white">Карина М.</h4>
+                        <span class="text-xs text-champagne">Услуга: Маникюр</span>
+                    </div>
+                </div>
+
+                <div class="bg-graphite p-8 rounded-2xl border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed mb-8">
+                        «Хожу сюда на брови и ресницы. Мастера настоящие профессионалы, чувствуют клиента с полуслова. Очень удобно рассчитываться через Kaspi Red.»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-base text-white">Асель К.</h4>
+                        <span class="text-xs text-champagne">Услуга: Брови и ресницы</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="bg-graphite border-t border-white/5 py-16">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="text-center md:text-left">
+                <span class="font-serif text-2xl tracking-wider text-champagne block mb-2">Алина</span>
+                <p class="text-gray-400 text-xs tracking-wider uppercase">ust-kamenogorsk</p>
+            </div>
+
+            <div class="text-gray-500 text-xs text-center">
+                &copy; 2026 Премиум бьюти-пространство «Алина». Все права защищены.
+            </div>
+
+            <div>
+                <a href="https://wa.me/77058187333?text=Здравствуйте!%20Хочу%20получить%20консультацию%20в%20«Алина»" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center px-6 py-3 rounded-full border border-champagne text-champagne text-xs uppercase tracking-widest hover:bg-champagne hover:text-graphite smooth-transition">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт для интерактивного блока записи -->
+    <script>
+        function openWhatsApp() {
+            const selectedRadio = document.querySelector('input[name="direction"]:checked');
+            const directionValue = selectedRadio ? selectedRadio.value : 'консультацию';
+            const text = `Здравствуйте! Подскажите пожалуйста свободные окошки по направлению: ${directionValue}.`;
+            const encodedText = encodeURIComponent(text);
+            const url = `https://wa.me/77058187333?text=${encodedText}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
