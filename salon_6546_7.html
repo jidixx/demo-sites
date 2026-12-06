@@ -3,52 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LashRoom — Студия взгляда премиум-класса в Усть-Каменогорске</title>
-    <!-- Tailwind CSS CDN -->
+    <title>LashRoom — Студия премиум-наращивания ресниц в Усть-Каменогорске</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css252?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        gold: {
-                            DEFAULT: '#D4AF37',
-                            light: '#F3E5AB',
-                            dark: '#AA8C2C',
-                        },
-                        darkBg: '#121212',
-                        cardBg: '#1A1A1A',
+                        brand: {
+                            50: '#fdf8f6',
+                            100: '#fbeee9',
+                            500: '#d4836f',
+                            600: '#b86854',
+                            900: '#4a2c24',
+                        }
                     },
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="bg-darkBg text-gray-100 font-sans antialiased selection:bg-gold selection:text-black">
+<body class="bg-stone-950 text-stone-100 font-sans antialiased selection:bg-brand-500 selection:text-white">
 
     <!-- Шапка -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-darkBg/90 backdrop-blur-md border-b border-gray-800">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-stone-950/80 backdrop-blur-md border-b border-stone-800/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#" class="text-2xl font-bold tracking-wider text-white">
-                LASH<span class="text-gold">ROOM</span>
+            <a href="#" class="font-serif text-2xl font-bold tracking-wider text-white">
+                LASH<span class="text-brand-500 font-normal italic">Room</span>
             </a>
             
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
-                <a href="#services" class="hover:text-gold transition-colors">Услуги и цены</a>
-                <a href="#masters" class="hover:text-gold transition-colors">Мастера</a>
-                <a href="#reviews" class="hover:text-gold transition-colors">Отзывы</a>
-                <a href="#contacts" class="hover:text-gold transition-colors">Контакты</a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-stone-300">
+                <a href="#services" class="hover:text-brand-500 transition-colors">Услуги</a>
+                <a href="#masters" class="hover:text-brand-500 transition-colors">Мастера</a>
+                <a href="#reviews" class="hover:text-brand-500 transition-colors">Отзывы</a>
+                <a href="#contacts" class="hover:text-brand-500 transition-colors">Контакты</a>
             </nav>
 
             <div class="flex items-center space-x-4">
                 <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
-                   target="_blank"
-                   class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gold hover:bg-gold-light text-black font-semibold text-sm transition-all shadow-lg shadow-gold/20">
+                   class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white text-sm font-medium transition-all shadow-lg shadow-brand-500/20">
                     Записаться
                 </a>
             </div>
@@ -56,175 +54,176 @@
     </header>
 
     <!-- Главный экран -->
-    <section class="relative min-h-screen flex items-center justify-center pt-20 pb-16 overflow-hidden">
-        <div class="absolute inset-0 z-0 opacity-45">
-            <img src="https://images.unsplash.com/photo-1512290900722-9a707b82b9db?auto=format&fit=crop&w=2000&q=80" alt="Background" class="w-full h-full object-cover">
-            <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-darkBg/60 to-transparent"></div>
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1920&auto=format&fit=crop" 
+                 alt="Background" class="w-full h-full object-cover opacity-25 scale-105 animate-pulse duration-[10000ms]">
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/60 to-transparent"></div>
         </div>
 
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/5 border border-gold/30 text-gold text-xs font-medium uppercase tracking-widest mb-6 backdrop-blur-sm">
-                <span>Премиум студия взгляда в Усть-Каменогорске</span>
-            </div>
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-6 leading-tight">
-                Подчеркните вашу <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-gold via-gold-light to-gold-dark">естественную красоту</span>
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
+            <span class="inline-block py-1.5 px-4 rounded-full bg-stone-900 border border-stone-800 text-brand-500 text-xs sm:text-sm tracking-widest uppercase mb-6">
+                Премиум студия взгляда • Усть-Каменогорск
+            </span>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-6 leading-tight">
+                Идеальные ресницы <br><span class="italic font-normal text-brand-500">без лишних слов</span>
             </h1>
-            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-gray-300 mb-10 font-light">
-                Профессиональное наращивание ресниц, идеальные брови и ламинирование с гарантией качества в уютной атмосфере LashRoom.
+            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-stone-400 mb-10 font-light">
+                Подчеркнем вашу естественную красоту за 1.5 - 2 часа. Премиум материалы, анатомические матрасы и гарантия на носку от 4 недель.
             </p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
-                   target="_blank"
-                   class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold hover:bg-gold-light text-black font-bold text-base transition-all shadow-xl shadow-gold/20 flex items-center justify-center space-x-3">
-                    <i class="fa-brands fa-whatsapp text-xl"></i>
-                    <span>Записаться в WhatsApp</span>
+                   class="w-full sm:w-auto px-8 py-4 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-medium text-base transition-all shadow-xl shadow-brand-500/30">
+                    Онлайн-запись в WhatsApp
                 </a>
                 <a href="#services" 
-                   class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 text-white font-medium text-base transition-all border border-white/10 backdrop-blur-sm">
-                    Смотреть прайс
+                   class="w-full sm:w-auto px-8 py-4 rounded-full bg-stone-900 hover:bg-stone-800 text-stone-300 font-medium text-base border border-stone-800 transition-all">
+                    Посмотреть прайс
                 </a>
             </div>
 
-            <!-- Преимущества в цифрах -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20 pt-10 border-t border-gray-800/80">
-                <div class="text-center">
-                    <div class="text-3xl sm:text-4xl font-bold text-gold mb-1">100%</div>
-                    <div class="text-xs sm:text-sm text-gray-400">Безопасные материалы</div>
+            <!-- Статистика -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-3xl mx-auto mt-20 pt-10 border-t border-stone-900">
+                <div>
+                    <div class="font-serif text-3xl sm:text-4xl text-white font-bold">4 недели</div>
+                    <div class="text-xs sm:text-sm text-stone-500 mt-1">Средняя носка ресниц</div>
                 </div>
-                <div class="text-center">
-                    <div class="text-3xl sm:text-4xl font-bold text-gold mb-1">4 недели</div>
-                    <div class="text-xs sm:text-sm text-gray-400">Стойкость носки</div>
+                <div>
+                    <div class="font-serif text-3xl sm:text-4xl text-white font-bold">100%</div>
+                    <div class="text-xs sm:text-sm text-stone-500 mt-1">Безопасность для родных ресниц</div>
                 </div>
-                <div class="text-center">
-                    <div class="text-3xl sm:text-4xl font-bold text-gold mb-1">5 лет</div>
-                    <div class="text-xs sm:text-sm text-gray-400">Опыт мастеров</div>
-                </div>
-                <div class="text-center">
-                    <div class="text-3xl sm:text-4xl font-bold text-gold mb-1">1500+</div>
-                    <div class="text-xs sm:text-sm text-gray-400">Довольных клиенток</div>
+                <div class="col-span-2 md:col-span-1">
+                    <div class="font-serif text-3xl sm:text-4xl text-white font-bold">4 800+</div>
+                    <div class="text-xs sm:text-sm text-stone-500 mt-1">Довольных клиентов</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Прайс-лист и услуги -->
-    <section id="services" class="py-24 bg-cardBg/50 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Услуги и цены</h2>
-                <p class="text-gray-400">Выберите процедуру, которая подчеркнет ваш неповторимый образ</p>
+    <!-- Прайс-лист -->
+    <section id="services" class="py-24 bg-stone-900/50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Услуги и цены</h2>
+                <p class="text-stone-400">Выберите подходящий объем и эффект. Стоимость зависит от категории выбранного мастера.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="grid gap-6">
                 <!-- Услуга 1 -->
-                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 hover:border-gold/50 transition-all flex flex-col justify-between group">
+                <div class="bg-stone-900 border border-stone-800/80 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 hover:border-brand-500/50 transition-all">
                     <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-xl font-semibold text-white group-hover:text-gold transition-colors">Классическое наращивание</h3>
-                            <span class="text-gold font-bold text-lg">7 500 ₸</span>
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Классическое наращивание</h3>
+                            <span class="text-xs bg-stone-800 text-stone-300 px-2.5 py-1 rounded-full">1 ч. 30 мин</span>
                         </div>
-                        <p class="text-gray-400 text-sm mb-6">Естественный объем, эффект накрашенных ресниц для легкого повседневного образа.</p>
+                        <p class="text-sm text-stone-400">Эффект накрашенных ресниц, максимальная естественность.</p>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
-                        <span class="text-xs text-gray-500"><i class="fa-regular fa-clock mr-1"></i> 1 ч. 30 мин</span>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20Классическое%20наращивание" 
-                           target="_blank"
-                           class="px-4 py-2 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
+                    <div class="flex items-center justify-between w-full sm:w-auto gap-6">
+                        <div class="text-right">
+                            <span class="text-2xl font-bold text-white">от 8 500 ₸</span>
+                        </div>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
+                           class="px-5 py-2.5 rounded-full bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
                             Записаться
                         </a>
                     </div>
                 </div>
 
                 <!-- Услуга 2 -->
-                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 hover:border-gold/50 transition-all flex flex-col justify-between group">
+                <div class="bg-stone-900 border border-stone-800/80 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 hover:border-brand-500/50 transition-all">
                     <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-xl font-semibold text-white group-hover:text-gold transition-colors">Объем 2D</h3>
-                            <span class="text-gold font-bold text-lg">9 000 ₸</span>
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Объем 2D</h3>
+                            <span class="text-xs bg-stone-800 text-stone-300 px-2.5 py-1 rounded-full">1 ч. 45 мин</span>
                         </div>
-                        <p class="text-gray-400 text-sm mb-6">Умеренный дополнительный объем, выразительный взгляд без утяжеления.</p>
+                        <p class="text-sm text-stone-400">Легкий и выразительный объем для повседневного образа.</p>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
-                        <span class="text-xs text-gray-500"><i class="fa-regular fa-clock mr-1"></i> 1 ч. 45 мин</span>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20Объем%202D" 
-                           target="_blank"
-                           class="px-4 py-2 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
+                    <div class="flex items-center justify-between w-full sm:w-auto gap-6">
+                        <div class="text-right">
+                            <span class="text-2xl font-bold text-white">от 10 000 ₸</span>
+                        </div>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
+                           class="px-5 py-2.5 rounded-full bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
                             Записаться
                         </a>
                     </div>
                 </div>
 
                 <!-- Услуга 3 -->
-                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 hover:border-gold/50 transition-all flex flex-col justify-between group">
+                <div class="bg-stone-900 border border-stone-800/80 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 hover:border-brand-500/50 transition-all">
                     <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-xl font-semibold text-white group-hover:text-gold transition-colors">Объем 3D</h3>
-                            <span class="text-gold font-bold text-lg">11 000 ₸</span>
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Объем 3D</h3>
+                            <span class="text-xs bg-stone-800 text-stone-300 px-2.5 py-1 rounded-full">2 часа</span>
                         </div>
-                        <p class="text-gray-400 text-sm mb-6">Яркий и пушистый объем для тех, кто любит заметные, роскошные ресницы.</p>
+                        <p class="text-sm text-stone-400">Глубокий взгляд, пушистые и насыщенные ресницы.</p>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
-                        <span class="text-xs text-gray-500"><i class="fa-regular fa-clock mr-1"></i> 2 ч. 00 мин</span>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20Объем%203D" 
-                           target="_blank"
-                           class="px-4 py-2 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
+                    <div class="flex items-center justify-between w-full sm:w-auto gap-6">
+                        <div class="text-right">
+                            <span class="text-2xl font-bold text-white">от 12 000 ₸</span>
+                        </div>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
+                           class="px-5 py-2.5 rounded-full bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
                             Записаться
                         </a>
                     </div>
                 </div>
 
                 <!-- Услуга 4 -->
-                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 hover:border-gold/50 transition-all flex flex-col justify-between group">
+                <div class="bg-stone-900 border border-stone-800/80 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 hover:border-brand-500/50 transition-all">
                     <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-xl font-semibold text-white group-hover:text-gold transition-colors">Голливудский объем (4-6D)</h3>
-                            <span class="text-gold font-bold text-lg">13 500 ₸</span>
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Голливуд / Мегаобъем (4-6D)</h3>
+                            <span class="text-xs bg-stone-800 text-stone-300 px-2.5 py-1 rounded-full">2 ч. 15 мин</span>
                         </div>
-                        <p class="text-gray-400 text-sm mb-6">Максимально густые и эффектные ресницы для особых случаев и фотосессий.</p>
+                        <p class="text-sm text-stone-400">Яркий, сценический объем для особых случаев.</p>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
-                        <span class="text-xs text-gray-500"><i class="fa-regular fa-clock mr-1"></i> 2 ч. 20 мин</span>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20Голливудский%20объем" 
-                           target="_blank"
-                           class="px-4 py-2 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
+                    <div class="flex items-center justify-between w-full sm:w-auto gap-6">
+                        <div class="text-right">
+                            <span class="text-2xl font-bold text-white">от 14 000 ₸</span>
+                        </div>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
+                           class="px-5 py-2.5 rounded-full bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
                             Записаться
                         </a>
                     </div>
                 </div>
 
                 <!-- Услуга 5 -->
-                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 hover:border-gold/50 transition-all flex flex-col justify-between group">
+                <div class="bg-stone-900 border border-stone-800/80 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 hover:border-brand-500/50 transition-all">
                     <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-xl font-semibold text-white group-hover:text-gold transition-colors">Ламинирование ресниц + ботокс</h3>
-                            <span class="text-gold font-bold text-lg">8 000 ₸</span>
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Ламинирование ресниц + ботокс</h3>
+                            <span class="text-xs bg-stone-800 text-stone-300 px-2.5 py-1 rounded-full">1 час</span>
                         </div>
-                        <p class="text-gray-400 text-sm mb-6">Питание, изгиб и темный пигмент на собственных ресницах. Эффект до 2 месяцев.</p>
+                        <p class="text-sm text-stone-400">Уход, питание и красивый естественный изгиб на 6-8 недель.</p>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
-                        <span class="text-xs text-gray-500"><i class="fa-regular fa-clock mr-1"></i> 1 ч. 15 мин</span>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20Ламинирование%20ресниц" 
-                           target="_blank"
-                           class="px-4 py-2 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
+                    <div class="flex items-center justify-between w-full sm:w-auto gap-6">
+                        <div class="text-right">
+                            <span class="text-2xl font-bold text-white">9 000 ₸</span>
+                        </div>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
+                           class="px-5 py-2.5 rounded-full bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
                             Записаться
                         </a>
                     </div>
                 </div>
 
                 <!-- Услуга 6 -->
-                <div class="bg-cardBg rounded-2xl p-6 border border-gray-800 hover:border-gold/50 transition-all flex flex-col justify-between group">
+                <div class="bg-stone-900 border border-stone-800/80 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 hover:border-brand-500/50 transition-all">
                     <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-xl font-semibold text-white group-hover:text-gold transition-colors">Оформление и окрашивание бровей</h3>
-                            <span class="text-gold font-bold text-lg">4 500 ₸</span>
+                        <div class="flex items-center gap-3 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Архитектура и окрашивание бровей</h3>
+                            <span class="text-xs bg-stone-800 text-stone-300 px-2.5 py-1 rounded-full">45 мин</span>
                         </div>
-                        <p class="text-gray-400 text-sm mb-6">Архитектура бровей, подбор идеальной формы, коррекция воск/пинцет и стойкое окрашивание.</p>
+                        <p class="text-sm text-stone-400">Идеальная форма и оттенок, подходящие под ваш тип лица.</p>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
-                        <span class="text-xs text-gray-500"><i class="fa-regular fa-clock mr-1"></i> 50 мин</span>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20Оформление%20бровей" 
-                           target="_blank"
-                           class="px-4 py-2 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
+                    <div class="flex items-center justify-between w-full sm:w-auto gap-6">
+                        <div class="text-right">
+                            <span class="text-2xl font-bold text-white">5 500 ₸</span>
+                        </div>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" 
+                           class="px-5 py-2.5 rounded-full bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
                             Записаться
                         </a>
                     </div>
@@ -234,82 +233,82 @@
     </section>
 
     <!-- Мастера -->
-    <section id="masters" class="py-24 relative">
+    <section id="masters" class="py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Наши мастера</h2>
-                <p class="text-gray-400">Профессионалы сметы, которые регулярно повышают квалификацию и любят свое дело</p>
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Наши мастера</h2>
+                <p class="text-stone-400">Профессионалы с опытом работы от 3 лет, которые постоянно повышают квалификацию.</p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Мастер 1 -->
-                <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 group">
-                    <div class="h-72 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Мастер Анна" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cardBg via-transparent to-transparent"></div>
+                <div class="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&auto=format&fit=crop" 
+                             alt="Мастер Алина" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent"></div>
                     </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-xl font-bold text-white mb-1">Анна</h3>
-                        <p class="text-gold text-sm font-medium mb-3">Топ-мастер, основатель студии</p>
-                        <p class="text-gray-400 text-xs mb-6">Опыт работы: 6 лет. Специалист по сложным объемам и моделированию взгляда.</p>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20мастеру%20Анне" 
-                           target="_blank"
-                           class="inline-block w-full py-2.5 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
-                            Записаться к Анне
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider">Топ-мастер</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1 mb-2">Алина</h3>
+                        <p class="text-xs text-stone-400 mb-6">Опыт: 5 лет. Специалист по сложным эффектам (Kim, Аниме, Мокрый эффект).</p>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%90%D0%BB%D0%B8%D0%BD%D0%B5" 
+                           class="block w-full text-center py-3 rounded-xl bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
+                            Записаться к Алине
                         </a>
                     </div>
                 </div>
 
                 <!-- Мастер 2 -->
-                <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 group">
-                    <div class="h-72 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80" alt="Мастер Кристина" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cardBg via-transparent to-transparent"></div>
+                <div class="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=600&auto=format&fit=crop" 
+                             alt="Мастер Диана" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent"></div>
                     </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-xl font-bold text-white mb-1">Кристина</h3>
-                        <p class="text-gold text-sm font-medium mb-3">Мастер-универсал</p>
-                        <p class="text-gray-400 text-xs mb-6">Опыт работы: 4 года. Виртуоз классики и естественных объемов 2D.</p>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20мастеру%20Кристине" 
-                           target="_blank"
-                           class="inline-block w-full py-2.5 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
-                            Записаться к Кристине
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Мастер 3 -->
-                <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 group">
-                    <div class="h-72 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80" alt="Мастер Диана" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cardBg via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-xl font-bold text-white mb-1">Диана</h3>
-                        <p class="text-gold text-sm font-medium mb-3">Мастер по ламинированию</p>
-                        <p class="text-gray-400 text-xs mb-6">Опыт работы: 3 года. Специалист по ламинированию ресниц и уходу за бровями.</p>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20мастеру%20Диане" 
-                           target="_blank"
-                           class="inline-block w-full py-2.5 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider">Мастер-универсал</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1 mb-2">Диана</h3>
+                        <p class="text-xs text-stone-400 mb-6">Опыт: 3 года. Скоростное наращивание без потери качества за 1.5 часа.</p>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%94%D0%B8%D0%B0%D0%BD%D0%B5" 
+                           class="block w-full text-center py-3 rounded-xl bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
                             Записаться к Диане
                         </a>
                     </div>
                 </div>
 
-                <!-- Мастер 4 -->
-                <div class="bg-cardBg rounded-2xl overflow-hidden border border-gray-800 group">
-                    <div class="h-72 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="Мастер Алина" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cardBg via-transparent to-transparent"></div>
+                <!-- Мастер 3 -->
+                <div class="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=600&auto=format&fit=crop" 
+                             alt="Мастер Камила" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent"></div>
                     </div>
-                    <div class="p-6 text-center">
-                        <h3 class="text-xl font-bold text-white mb-1">Алина</h3>
-                        <p class="text-gold text-sm font-medium mb-3">Мастер-бровист</p>
-                        <p class="text-gray-400 text-xs mb-6">Опыт работы: 3 года. Архитектура бровей, долговременная укладка и идеальные линии.</p>
-                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20мастеру%20Алине" 
-                           target="_blank"
-                           class="inline-block w-full py.2.5 rounded-xl bg-gold/10 hover:bg-gold text-gold hover:text-black font-semibold text-xs transition-all">
-                            Записаться к Алине
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider">Ведущий мастер</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1 mb-2">Камила</h3>
+                        <p class="text-xs text-stone-400 mb-6">Опыт: 4 года. Эксперт по ламинированию и идеальным бровям.</p>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB%D0%B5" 
+                           class="block w-full text-center py-3 rounded-xl bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
+                            Записаться к Камиле
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Мастер 4 -->
+                <div class="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=600&auto=format&fit=crop" 
+                             alt="Мастер Айгерим" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider">Мастер</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1 mb-2">Айгерим</h3>
+                        <p class="text-xs text-stone-400 mb-6">Опыт: 3 года. Специализируется на классике и легких 2D объемах.</p>
+                        <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D1%81%D1%8F%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%90%D0%B9%D0%B3%D0%B5%D1%80%D0%B8%D0%BC" 
+                           class="block w-full text-center py-3 rounded-xl bg-stone-800 hover:bg-brand-500 text-white text-sm font-medium transition-all">
+                            Записаться к Айгерим
                         </a>
                     </div>
                 </div>
@@ -317,74 +316,68 @@
         </div>
     </section>
 
-    <!-- Блок отзывов -->
-    <section id="reviews" class="py-24 bg-cardBg/50 relative">
+    <!-- Отзывы -->
+    <section id="reviews" class="py-24 bg-stone-900/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Отзывы наших клиенток</h2>
-                <p class="text-gray-400">Что говорят о нас жительницы Усть-Каменогорска</p>
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Отзывы клиентов</h2>
+                <p class="text-stone-400">Нам доверяют свой взгляд более 400 постоянных гостьих ежемесячно.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Отзыв 1 -->
-                <div class="bg-cardBg p-8 rounded-2xl border border-gray-800 flex flex-col justify-between">
+                <div class="bg-stone-900 border border-stone-800 rounded-2xl p-8 flex flex-col justify-between">
                     <div>
-                        <div class="flex text-gold mb-4 space-x-1">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
+                        <div class="flex text-brand-500 mb-4 space-x-1">
+                            ★★★★★
                         </div>
-                        <p class="text-gray-300 text-sm italic mb-6">«Хожу к Анне уже больше года. Реснички носятся отлично, почти 4 недели без проблем! Очень уютная студия, удобные кушетки, засыпаю каждый раз. Рекомендую всем подругам!»</p>
+                        <p class="text-stone-300 text-sm leading-relaxed mb-6">
+                            «Была у мастера Алины на 2D. Это лучший сервис в Усть-Каменогорске! Кушетка невероятно удобная, спина вообще не устала за полтора часа. Ресницы носятся отлично уже больше месяца!»
+                        </p>
                     </div>
-                    <div class="flex items-center space-x-3 pt-4 border-t border-gray-800">
-                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold font-bold">М</div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-stone-800">
+                        <div class="w-10 h-10 rounded-full bg-brand-500/20 text-brand-500 flex items-center font-bold justify-center">М</div>
                         <div>
-                            <div class="text-sm font-semibold text-white">Мадина Каримова</div>
-                            <div class="text-xs text-gray-500">Усть-Каменогорск</div>
+                            <div class="text-sm font-bold text-white">Мадина С.</div>
+                            <div class="text-xs text-stone-500">Наращивание 2D</div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Отзыв 2 -->
-                <div class="bg-cardBg p-8 rounded-2xl border border-gray-800 flex flex-col justify-between">
+                <div class="bg-stone-900 border border-stone-800 rounded-2xl p-8 flex flex-col justify-between">
                     <div>
-                        <div class="flex text-gold mb-4 space-x-1">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
+                        <div class="flex text-brand-500 mb-4 space-x-1">
+                            ★★★★★
                         </div>
-                        <p class="text-gray-300 text-sm italic mb-6">«Делала ламинирование ресниц и оформление бровей у Дианы. Результат превзошел ожидания! Взгляд открытый, естественный. Очень вежливый персонал и вкусный кофе.»</p>
+                        <p class="text-stone-300 text-sm leading-relaxed mb-6">
+                            «Делала ламинирование ресниц у Камилы. Результат превзошел ожидания! Свои реснички стали такими закрученными и темными, будто накрашены тушью. Атмосфера в студии очень уютная и стильная.»
+                        </p>
                     </div>
-                    <div class="flex items-center space-x-3 pt-4 border-t border-gray-800">
-                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold font-bold">А</div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-stone-800">
+                        <div class="w-10 h-10 rounded-full bg-brand-500/20 text-brand-500 flex items-center font-bold justify-center">Е</div>
                         <div>
-                            <div class="text-sm font-semibold text-white">Айгерим Смагулова</div>
-                            <div class="text-xs text-gray-500">Усть-Каменогорск</div>
+                            <div class="text-sm font-bold text-white">Екатерина В.</div>
+                            <div class="text-xs text-stone-500">Ламинирование</div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Отзыв 3 -->
-                <div class="bg-cardBg p-8 rounded-2xl border border-gray-800 flex flex-col justify-between">
+                <div class="bg-stone-900 border border-stone-800 rounded-2xl p-8 flex flex-col justify-between">
                     <div>
-                        <div class="flex text-gold mb-4 space-x-1">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
+                        <div class="flex text-brand-500 mb-4 space-x-1">
+                            ★★★★★
                         </div>
-                        <p class="text-gray-300 text-sm italic mb-6">«Лучшая студия в городе! Отличный сервис, всегда чисто. Кристина делает шикарный объем 2D, ресницы невесомые. Очень удобно, что можно расплатиться через Kaspi Red.»</p>
+                        <p class="text-stone-300 text-sm leading-relaxed mb-6">
+                            «Очень удобно, что можно оплатить через Kaspi Red! Хожу сюда постоянно на 3D объем к Диане. Никаких склеек, ресничка к ресничке. Очень рекомендую студию LashRoom!»
+                        </p>
                     </div>
-                    <div class="flex items-center space-x-3 pt-4 border-t border-gray-800">
-                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold font-bold">Е</div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-stone-800">
+                        <div class="w-10 h-10 rounded-full bg-brand-500/20 text-brand-500 flex items-center font-bold justify-center">А</div>
                         <div>
-                            <div class="text-sm font-semibold text-white">Елена Васильева</div>
-                            <div class="text-xs text-gray-500">Усть-Каменогорск</div>
+                            <div class="text-sm font-bold text-white">Алия К.</div>
+                            <div class="text-xs text-stone-500">Наращивание 3D</div>
                         </div>
                     </div>
                 </div>
@@ -392,67 +385,45 @@
         </div>
     </section>
 
-    <!-- Подвал и контакты -->
-    <footer id="contacts" class="bg-black border-t border-gray-800 py-16">
+    <!-- Подвал и Контакты -->
+    <footer id="contacts" class="bg-stone-950 border-t border-stone-900 pt-16 pb-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-                <!-- О студии -->
-                <div class="space-y-4">
-                    <a href="#" class="text-2xl font-bold tracking-wider text-white">
-                        LASH<span class="text-gold">ROOM</span>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                <div class="md:col-span-2">
+                    <a href="#" class="font-serif text-2xl font-bold tracking-wider text-white inline-block mb-4">
+                        LASH<span class="text-brand-500 font-normal italic">Room</span>
                     </a>
-                    <p class="text-gray-400 text-sm">
-                        Премиальная студия взгляда в Усть-Каменогорске. Безупречное качество, материалы премиум-класса и забота о каждой клиентке.
+                    <p class="text-stone-400 text-sm max-w-sm mb-6">
+                        Премиальная студия наращивания ресниц и моделирования взгляда в Усть-Каменогорске. Безупречное качество и забота о каждой гостье.
                     </p>
-                </div>
-
-                <!-- Контакты -->
-                <div class="space-y-4">
-                    <h4 class="text-white font-semibold text-lg">Контакты</h4>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><i class="fa-solid fa-location-dot text-gold mr-2"></i> г. Усть-Каменогорск, ул. Казахстан, 59</li>
-                        <li><i class="fa-solid fa-phone text-gold mr-2"></i> +7 (771) 577-65-46</li>
-                        <li><i class="fa-solid fa-clock text-gold mr-2"></i> Ежедневно с 10:00 до 20:00</li>
-                    </ul>
-                </div>
-
-                <!-- Быстрые ссылки -->
-                <div class="space-y-4">
-                    <h4 class="text-white font-semibold text-lg">Навигация</h4>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><a href="#services" class="hover:text-gold transition-colors">Услуги и цены</a></li>
-                        <li><a href="#masters" class="hover:text-gold transition-colors">Наши мастера</a></li>
-                        <li><a href="#reviews" class="hover:text-gold transition-colors">Отзывы</a></li>
-                        <li><a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" target="_blank" class="hover:text-gold transition-colors">Запись в WhatsApp</a></li>
-                    </ul>
-                </div>
-
-                <!-- Способы оплаты -->
-                <div class="space-y-4">
-                    <h4 class="text-white font-semibold text-lg">Способы оплаты</h4>
-                    <p class="text-gray-400 text-sm">У нас доступны удобные способы безналичного расчета:</p>
-                    <div class="flex flex-wrap gap-3">
-                        <div class="px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-xs font-medium text-white flex items-center space-x-2">
-                            <span class="w-2 h-2 rounded-full bg-red-500"></span>
-                            <span>Kaspi QR</span>
-                        </div>
-                        <div class="px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-xs font-medium text-white flex items-center space-x-2">
-                            <span class="w-2 h-2 rounded-full bg-red-600"></span>
-                            <span>Kaspi Red</span>
-                        </div>
-                        <div class="px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-xs font-medium text-white">
-                            <span>Visa / Masterart</span>
-                        </div>
+                    <div class="flex items-center space-x-4 text-xs font-semibold tracking-wider text-stone-300">
+                        <span class="px-3 py-1.5 rounded-lg bg-red-600/20 text-red-400 border border-red-600/30">Kaspi Red</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">Kaspi QR</span>
                     </div>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Контакты</h4>
+                    <ul class="space-y-3 text-sm text-stone-400">
+                        <li>г. Усть-Каменогорск, ул. Казахстан, 70</li>
+                        <li><a href="tel:+77715776546" class="hover:text-white transition-colors">+7 (771) 577-65-46</a></li>
+                        <li>Ежедневно с 10:00 до 20:00</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-white mb-4">Навигация</h4>
+                    <ul class="space-y-2 text-sm text-stone-400">
+                        <li><a href="#services" class="hover:text-white transition-colors">Услуги и цены</a></li>
+                        <li><a href="#masters" class="hover:text-white transition-colors">Наши мастера</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition-colors">Отзывы</a></li>
+                        <li><a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" class="text-brand-500 hover:underline">Записаться в WhatsApp</a></li>
+                    </ul>
                 </div>
             </div>
 
-            <div class="pt-8 border-t border-gray-800/80 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
-                <p>&copy; 2026 LashRoom Ust-Kamenogorsk. Все права защищены.</p>
-                <div class="flex space-x-6 mt-4 sm:mt-0">
-                    <a href="https://wa.me/77715776546?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20LashRoom" target="_blank" class="hover:text-gold transition-colors text-lg"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="#" class="hover:text-gold transition-colors text-lg"><i class="fa-brands fa-instagram"></i></a>
-                </div>
+            <div class="pt-8 border-t border-stone-900 text-center text-xs text-stone-600">
+                &copy; 2024 LashRoom Ust-Kamenogorsk. Все права защищены.
             </div>
         </div>
     </footer>
