@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Beauty Studio — Премиальная студия красоты в Усть-Каменогорске</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#121214',
+                        anthracite: '#1C1C20',
+                        champagne: '#E5C185',
+                        'champagne-hover': '#d4b074',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-white font-sans antialiased selection:bg-champagne selection:text-dark">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-dark/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-xl tracking-wider text-champagne">
+                LUCKY <span class="text-white font-sans font-light text-sm tracking-widest block uppercase">Beauty Studio</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-light text-gray-300">
+                <a href="#services" class="hover:text-champagne transition-colors duration-300">Услуги</a>
+                <a href="#advantages" class="hover:text-champagne transition-colors duration-300">Преимущества</a>
+                <a href="#quiz" class="hover:text-champagne transition-colors duration-300">Запись</a>
+                <a href="#reviews" class="hover:text-champagne transition-colors duration-300">Отзывы</a>
+            </nav>
+            <a href="https://wa.me/77052829966?text=Здравствуйте!%20Хочу%20записаться%20в%20«Lucky%20Beauty%20Studio»" target="_blank" class="hidden sm:inline-block px-5 py-2.5 border border-champagne text-champagne text-xs uppercase tracking-widest hover:bg-champagne hover:text-dark transition-all duration-300">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(229,193,133,0.03)_0,transparent_70%)] pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto text-center z-10">
+            <span class="inline-block text-champagne text-xs uppercase tracking-[0.3em] mb-6 font-light">Премиальное пространство красоты</span>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-tight mb-8">
+                Совершенство в каждой <span class="italic text-champagne">детали</span>
+            </h1>
+            <p class="text-gray-400 font-light text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
+                Эстетика, высокий сервис и безупречный результат в самом сердце Усть-Каменогорска. Создаем ваш неповторимый образ.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-champagne text-dark text-xs uppercase tracking-widest font-medium hover:bg-champagne-hover transition-all duration-300">
+                    Выбрать услугу
+                </a>
+                <a href="#quiz" class="w-full sm:w-auto px-8 py-4 border border-white/20 text-white text-xs uppercase tracking-widest font-light hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Быстрая запись
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages" class="py-24 px-6 bg-anthracite/40 border-y border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.2em] mb-3 block">Стандарты студии</span>
+                <h2 class="font-serif text-3xl sm:text-4xl">Почему выбирают нас</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Fact 1 -->
+                <div class="p-8 bg-anthracite border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                    <div>
+                        <div class="text-champagne font-serif text-2xl mb-4">01</div>
+                        <h3 class="font-medium text-lg mb-3">Безупречная стерильность</h3>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed">Медицинская стерилизация инструментов, однократные расходные материалы и строгий контроль гигиены.</p>
+                    </div>
+                </div>
+                <!-- Fact 2 -->
+                <div class="p-8 bg-anthracite border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                    <div>
+                        <div class="text-champagne font-serif text-2xl mb-4">02</div>
+                        <h3 class="font-medium text-lg mb-3">Премиум-материалы</h3>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed">Работаем исключительно с сертифицированными люкс-брендами косметики и материалов со всего мира.</p>
+                    </div>
+                </div>
+                <!-- Fact 3 -->
+                <div class="p-8 bg-anthracite border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                    <div>
+                        <div class="text-champagne font-serif text-2xl mb-4">03</div>
+                        <h3 class="font-medium text-lg mb-3">Индивидуальный подход</h3>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed">Персональный подбор ухода и процедур с учетом особенностей вашей внешности и пожеланий.</p>
+                    </div>
+                </div>
+                <!-- Fact 4 -->
+                <div class="p-8 bg-anthracite border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                    <div>
+                        <div class="text-champagne font-serif text-2xl mb-4">04</div>
+                        <h3 class="font-medium text-lg mb-3">Удобная оплата</h3>
+                        <p class="text-gray-400 text-sm font-light leading-relaxed">Принимаем к оплате любые карты, а также доступны сервисы Kaspi QR и рассрочка Kaspi Red.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-16">
+            <span class="text-champagne text-xs uppercase tracking-[0.2em] mb-3 block">Прейскурант</span>
+            <h2 class="font-serif text-3xl sm:text-4xl">Популярные услуги</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service 1 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl">Сложное окрашивание</h3>
+                        <span class="text-champagne text-sm font-medium">от 12 000 ₸</span>
+                    </div>
+                    <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">Плавные переходы, сохранение качества волос, роскошный блеск и глубокий благородный оттенок.</p>
+                </div>
+                <a href="https://wa.me/77052829966?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lucky%20Beauty%20Studio»" target="_blank" class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl">Комбинированный маникюр</h3>
+                        <span class="text-champagne text-sm font-medium">от 6 000 ₸</span>
+                    </div>
+                    <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">Идеально чистый маникюр, укрепление архитектуры ногтя и стойкое премиальное покрытие.</p>
+                </div>
+                <a href="https://wa.me/77052829966?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lucky%20Beauty%20Studio»" target="_blank" class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl">Архитектура бровей</h3>
+                        <span class="text-champagne text-sm font-medium">от 6 000 ₸</span>
+                    </div>
+                    <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">Моделирование формы, гармоничное окрашивание краской или хной и долговременная укладка.</p>
+                </div>
+                <a href="https://wa.me/77052829966?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lucky%20Beauty%20Studio»" target="_blank" class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl">Уход за волосами «Счастье»</h3>
+                        <span class="text-champagne text-sm font-medium">от 12 000 ₸</span>
+                    </div>
+                    <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">Глубокое восстановление структуры волос на молекулярном уровне, гладкость и зеркальный блеск.</p>
+                </div>
+                <a href="https://wa.me/77052829966?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lucky%20Beauty%20Studio»" target="_blank" class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl">Наращивание ресниц</h3>
+                        <span class="text-champagne text-sm font-medium">от 12 000 ₸</span>
+                    </div>
+                    <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">Легкое невесомое наращивание от классики до выразительного объема с учетом формы глаз.</p>
+                </div>
+                <a href="https://wa.me/77052829966?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lucky%20Beauty%20Studio»" target="_blank" class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between hover:border-champagne/40 transition-all duration-300">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl">Уходовая косметология</h3>
+                        <span class="text-champagne text-sm font-medium">от 12 000 ₸</span>
+                    </div>
+                    <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">Профессиональные чистки, пилинги и глубокое увлажнение для сияния и здоровья вашей кожи.</p>
+                </div>
+                <a href="https://wa.me/77052829966?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lucky%20Beauty%20Studio»" target="_blank" class="w-full py-3 border border-white/10 text-center text-xs uppercase tracking-widest hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz / Booking Section -->
+    <section id="quiz" class="py-24 px-6 bg-anthracite/40 border-y border-white/5">
+        <div class="max-w-3xl mx-auto bg-anthracite p-8 sm:p-12 border border-white/5">
+            <div class="text-center max-w-lg mx-auto mb-10">
+                <span class="text-champagne text-xs uppercase tracking-[0.2em] mb-3 block">Онлайн-подбор</span>
+                <h2 class="font-serif text-3xl sm:text-4xl mb-4">Быстрый подбор и запись</h2>
+                <p class="text-gray-400 text-sm font-light">Выберите интересующее направление, чтобы узнать свободные окошки</p>
+            </div>
+
+            <form id="booking-form" class="space-y-8" onsubmit="submitQuiz(event)">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Волосы" class="peer sr-only" checked>
+                        <div class="p-6 border border-white/10 bg-dark/50 text-center hover:border-champagne/50 peer-checked:border-champagne peer-checked:text-champagne transition-all duration-300">
+                            <span class="text-sm font-medium uppercase tracking-wider">Волосы</span>
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Ногти" class="peer sr-only">
+                        <div class="p-6 border border-white/10 bg-dark/50 text-center hover:border-champagne/50 peer-checked:border-champagne peer-checked:text-champagne transition-all duration-300">
+                            <span class="text-sm font-medium uppercase tracking-wider">Ногти</span>
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Ресницы и брови" class="peer sr-only">
+                        <div class="p-6 border border-white/10 bg-dark/50 text-center hover:border-champagne/50 peer-checked:border-champagne peer-checked:text-champagne transition-all duration-300">
+                            <span class="text-sm font-medium uppercase tracking-wider">Ресницы и брови</span>
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Косметология" class="peer sr-only">
+                        <div class="p-6 border border-white/10 bg-dark/50 text-center hover:border-champagne/50 peer-checked:border-champagne peer-checked:text-champagne transition-all duration-300">
+                            <span class="text-sm font-medium uppercase tracking-wider">Косметология</span>
+                        </div>
+                    </label>
+                </div>
+
+                <button type="submit" class="w-full py-4 bg-champagne text-dark text-xs uppercase tracking-widest font-medium hover:bg-champagne-hover transition-all duration-300">
+                    Узнать свободные окошки в WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-16">
+            <span class="text-champagne text-xs uppercase tracking-[0.2em] mb-3 block">Отзывы клиентов</span>
+            <h2 class="font-serif text-3xl sm:text-4xl">Что о нас говорят</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Review 1 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between">
+                <div>
+                    <div class="text-champagne mb-4 tracking-widest text-sm">★★★★★</div>
+                    <p class="text-gray-300 text-sm font-light mb-6 leading-relaxed">
+                        «Потрясающая студия в Усть-Каменогорске! Делала сложное окрашивание, результат превзошел все ожидания. Волосы живые, блестящие, цвет благородный. Сервис на высоте.»
+                    </p>
+                </div>
+                <span class="text-xs uppercase tracking-wider text-gray-400 font-medium">— Алина М.</span>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between">
+                <div>
+                    <div class="text-champagne mb-4 tracking-widest text-sm">★★★★★</div>
+                    <p class="text-gray-300 text-sm font-light mb-6 leading-relaxed">
+                        «Хожу сюда на маникюр и брови. Очень ценю безупречную чистоту и уютную атмосферу. Мастера — истинные профессионалы своего дела. Рекомендую от души!»
+                    </p>
+                </div>
+                <span class="text-xs uppercase tracking-wider text-gray-400 font-medium">— Динара К.</span>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-anthracite p-8 border border-white/5 flex flex-col justify-between">
+                <div>
+                    <div class="text-champagne mb-4 tracking-widest text-sm">★★★★★</div>
+                    <p class="text-gray-300 text-sm font-light mb-6 leading-relaxed">
+                        «Очень приятное место. Удобно, что можно расплатиться через Kaspi Red. Делала уходовые процедуры для лица, кожа сияет. Обязательно вернусь еще.»
+                    </p>
+                </div>
+                <span class="text-xs uppercase tracking-wider text-gray-400 font-medium">— Екатерина В.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-anthracite border-t border-white/5 py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div>
+                <a href="#" class="font-serif text-xl tracking-wider text-champagne mb-2 block">
+                    LUCKY <span class="text-white font-sans font-light text-xs tracking-widest block uppercase">Beauty Studio</span>
+                </a>
+                <p class="text-gray-400 text-xs tracking-wider uppercase">г. Усть-Каменогорск</p>
+            </div>
+
+            <div class="text-center md:text-right">
+                <p class="text-gray-400 text-xs font-light mb-3">Остались вопросы? Напишите нам в мессенджер</p>
+                <a href="https://wa.me/77052829966?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" class="inline-block px-6 py-3 bg-champagne text-dark text-xs uppercase tracking-widest font-medium hover:bg-champagne-hover transition-all duration-300">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/5 text-center text-gray-500 text-xs font-light">
+            &copy; 2026 Lucky Beauty Studio (ust-kamenogorsk). Все права защищены.
+        </div>
+    </footer>
+
+    <!-- Script for interactive quiz handling -->
+    <script>
+        function submitQuiz(event) {
+            event.preventDefault();
+            const selectedDirection = document.querySelector('input[name="direction"]:checked').value;
+            const message = encodeURIComponent(`Здравствуйте! Выбрано направление: ${selectedDirection}. Подскажите пожалуйста свободные окошки.`);
+            window.open(`https://wa.me/77052829966?text=${message}`, '_blank');
+        }
+    </script>
+</body>
+</html>
