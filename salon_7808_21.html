@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharm — Премиальный бьюти-бутик в Усть-Каменогорске</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        graphite: '#121214',
+                        anthracite: '#1C1C20',
+                        champagne: '#E5C185',
+                        'champagne-hover': '#d4b074',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #121214;
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-champagne {
+            color: #E5C185;
+        }
+        .bg-champagne {
+            background-color: #E5C185;
+        }
+        .border-champagne {
+            border-color: #E5C185;
+        }
+    </style>
+</head>
+<body class="bg-[#121214] text-white selection:bg-[#E5C185] selection:text-[#121214]">
+
+    <!-- Шапка -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#121214]/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl tracking-widest text-[#E5C185]">SHARM</a>
+            <nav class="hidden md:flex items-center space-x-10 text-sm tracking-wider uppercase font-light text-zinc-300">
+                <a href="#services" class="hover:text-[#E5C185] transition-colors duration-300">Услуги</a>
+                <a href="#advantages" class="hover:text-[#E5C185] transition-colors duration-300">Преимущества</a>
+                <a href="#booking" class="hover:text-[#E5C185] transition-colors duration-300">Запись</a>
+                <a href="#reviews" class="hover:text-[#E5C185] transition-colors duration-300">Отзывы</a>
+            </nav>
+            <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20записаться%20в%20«Sharm»" target="_blank" class="hidden sm:inline-block border border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] px-6 py-2.5 text-xs tracking-widest uppercase transition-all duration-300">
+                Связаться
+            </a>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20 bg-[radial-gradient(#E5C185_1px,transparent_1px)] [background-size:32px_32px]"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center">
+            <p class="text-[#E5C185] uppercase tracking-[0.3em] text-xs mb-6 font-medium">ust-kamenogorsk</p>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal tracking-tight mb-8 leading-tight">
+                Искусство вашей <br><span class="italic text-[#E5C185]">естественной</span> красоты
+            </h1>
+            <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto font-light mb-12 leading-relaxed">
+                Премиальное пространство эстетики в Усть-Каменогорске. Безупречный сервис, авторские методики и атмосфера абсолютного комфорта.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto bg-[#E5C185] text-[#121214] hover:bg-[#d4b074] px-8 py-4 text-xs tracking-widest uppercase font-medium transition-all duration-300">
+                    Выбрать услугу
+                </a>
+                <a href="#booking" class="w-full sm:w-auto border border-white/20 hover:border-[#E5C185] text-white px-8 py-4 text-xs tracking-widest uppercase font-medium transition-all duration-300">
+                    Быстрая запись
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: Почему выбирают нас -->
+    <section id="advantages" class="py-24 px-6 bg-[#1C1C20]/50 border-y border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-[#E5C185] uppercase tracking-[0.2em] text-xs block mb-3 font-medium">Философия бренда</span>
+                <h2 class="font-serif text-3xl sm:text-4xl">Почему выбирают нас</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Факти 1 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 hover:border-[#E5C185]/30 transition-all duration-300">
+                    <div class="text-[#E5C185] font-serif text-3xl mb-4">01</div>
+                <h3 class="font-serif text-xl mb-3">Безупречная стерильность</h3>
+                    <p class="text-zinc-400 text-sm font-light leading-relaxed">Медицинские стандарты дезинфекции и стерилизации. Безопасность каждого гостя — наш безусловный приоритет.</p>
+                </div>
+                <!-- Факт 2 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 hover:border-[#E5C185]/30 transition-all duration-300">
+                    <div class="text-[#E5C185] font-serif text-3xl mb-4">02</div>
+                    <h3 class="font-serif text-xl mb-3">Премиум-материалы</h3>
+                    <p class="text-zinc-400 text-sm font-light leading-relaxed">Работаем исключительно с сертифицированными люкс-брендами косметики и расходных материалов мирового уровня.</p>
+                </div>
+                <!-- Факт 3 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 hover:border-[#E5C185]/30 transition-all duration-300">
+                    <div class="text-[#E5C185] font-serif text-3xl mb-4">03</div>
+                    <h3 class="font-serif text-xl mb-3">Индивидуальный подход</h3>
+                    <p class="text-zinc-400 text-sm font-light leading-relaxed">Персональный подбор процедур и ухода с учетом особенностей вашей внешности, стиля и пожеланий.</p>
+                </div>
+                <!-- Факт 4 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 hover:border-[#E5C185]/30 transition-all duration-300">
+                    <div class="text-[#E5C185] font-serif text-3xl mb-4">04</div>
+                    <h3 class="font-serif text-xl mb-3">Удобная оплата</h3>
+                    <p class="text-zinc-400 text-sm font-light leading-relaxed">Для вашего комфорта доступны безналичный расчет, быстрый Kaspi QR и выгодная рассрочка Kaspi Red.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: Популярные услуги -->
+    <section id="services" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-[#E5C185] uppercase tracking-[0.2em] text-xs block mb-3 font-medium">Направления ухода</span>
+                <h2 class="font-serif text-3xl sm:text-4xl">Популярные услуги</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Услуга 1 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between hover:border-[#E5C185]/40 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl">Сложное окрашивание</h3>
+                            <span class="text-[#E5C185] font-medium text-lg">от 18 000 ₸</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm font-light leading-relaxed mb-6">Глубокие переливы оттенков, сохранение качества волос и благородный сияющий результат.</p>
+                    </div>
+                    <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sharm»" target="_blank" class="w-full border border-[#E5C185]/60 hover:border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] py-3 text-xs tracking-widest uppercase text-center transition-all duration-300 block">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between hover:border-[#E5C185]/40 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl">Уход за волосами</h3>
+                            <span class="text-[#E5C185] font-medium text-lg">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm font-light leading-relaxed mb-6">Интенсивное восстановление структуры волос, гладкость зеркального полотна и плотность.</p>
+                    </div>
+                    <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sharm»" target="_blank" class="w-full border border-[#E5C185]/60 hover:border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] py-3 text-xs tracking-widest uppercase text-center transition-all duration-300 block">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between hover:border-[#E5C185]/40 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl">Маникюр с покрытием</h3>
+                            <span class="text-[#E5C185] font-medium text-lg">от 8 000 ₸</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm font-light leading-relaxed mb-6">Безупречная эстетика ногтей, аккуратный маникюр и стойкое премиальное покрытие.</p>
+                    </div>
+                    <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sharm»" target="_blank" class="w-full border border-[#E5C185]/60 hover:border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] py-3 text-xs tracking-widest uppercase text-center transition-all duration-300 block">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between hover:border-[#E5C185]/40 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl">Архитектура бровей</h3>
+                            <span class="text-[#E5C185] font-medium text-lg">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm font-light leading-relaxed mb-6">Моделирование идеальной формы, гармоничный оттенок и долговременная укладка волосков.</p>
+                    </div>
+                    <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sharm»" target="_blank" class="w-full border border-[#E5C185]/60 hover:border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] py-3 text-xs tracking-widest uppercase text-center transition-all duration-300 block">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 5 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between hover:border-[#E5C185]/40 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl">Наращивание ресниц</h3>
+                            <span class="text-[#E5C185] font-medium text-lg">от 9 500 ₸</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm font-light leading-relaxed mb-6">Легкие невесомые объемы, подчеркивающие глубину взгляда и естественную красоту глаз.</p>
+                    </div>
+                    <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sharm»" target="_blank" class="w-full border border-[#E5C185]/60 hover:border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] py-3 text-xs tracking-widest uppercase text-center transition-all duration-300 block">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 6 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between hover:border-[#E5C185]/40 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl">Уход за лицом</h3>
+                            <span class="text-[#E5C185] font-medium text-lg">от 15 000 ₸</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm font-light leading-relaxed mb-6">Глубокое очищение, питание и мгновенный лифтинг-эффект для сияющей и здоровой кожи.</p>
+                    </div>
+                    <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Sharm»" target="_blank" class="w-full border border-[#E5C185]/60 hover:border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] py-3 text-xs tracking-widest uppercase text-center transition-all duration-300 block">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: Быстрый подбор и запись -->
+    <section id="booking" class="py-24 px-6 bg-[#1C1C20]/50 border-y border-white/5">
+        <div class="max-w-3xl mx-auto text-center">
+            <span class="text-[#E5C185] uppercase tracking-[0.2em] text-xs block mb-3 font-medium">Онлайн-подбор</span>
+            <h2 class="font-serif text-3xl sm:text-4xl mb-6">Быстрый подбор и запись</h2>
+            <p class="text-zinc-400 text-sm font-light mb-12">Выберите интересное направление, и мы моментально подберем для вас комфортное время визита в WhatsApp.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10 max-w-xl mx-auto">
+                <label class="cursor-pointer bg-[#1C1C20] border border-white/10 hover:border-[#E5C185] p-5 transition-all duration-300 flex items-center justify-center group">
+                    <input type="radio" name="service_direction" value="Волосы" class="hidden peer" checked>
+                    <span class="text-sm tracking-wider uppercase text-zinc-300 peer-checked:text-[#E5C185] peer-checked:font-medium">Волосы</span>
+                </label>
+                <label class="cursor-pointer bg-[#1C1C20] border border-white/10 hover:border-[#E5C185] p-5 transition-all duration-300 flex items-center justify-center group">
+                    <input type="radio" name="service_direction" value="Ногти" class="hidden peer">
+                    <span class="text-sm tracking-wider uppercase text-zinc-300 peer-checked:text-[#E5C185] peer-checked:font-medium">Ногти</span>
+                </label>
+                <label class="cursor-pointer bg-[#1C1C20] border border-white/10 hover:border-[#E5C185] p-5 transition-all duration-300 flex items-center justify-center group">
+                    <input type="radio" name="service_direction" value="Ресницы и брови" class="hidden peer">
+                    <span class="text-sm tracking-wider uppercase text-zinc-300 peer-checked:text-[#E5C185] peer-checked:font-medium">Ресницы и брови</span>
+                </label>
+                <label class="cursor-pointer bg-[#1C1C20] border border-white/10 hover:border-[#E5C185] p-5 transition-all duration-300 flex items-center justify-center group">
+                    <input type="radio" name="service_direction" value="Косметология" class="hidden peer">
+                    <span class="text-sm tracking-wider uppercase text-zinc-300 peer-checked:text-[#E5C185] peer-checked:font-medium">Косметология</span>
+                </label>
+            </div>
+
+            <a id="whatsapp-booking-btn" href="https://wa.me/77777487808?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" class="inline-block bg-[#E5C185] text-[#121214] hover:bg-[#d4b074] px-10 py-4 text-xs tracking-widest uppercase font-medium transition-all duration-300">
+                Узнать свободные окошки в WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Блок: Отзывы -->
+    <section id="reviews" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-[#E5C185] uppercase tracking-[0.2em] text-xs block mb-3 font-medium">Мнения клиентов</span>
+                <h2 class="font-serif text-3xl sm:text-4xl">Отзывы гостей</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Отзыв 1 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-zinc-300 text-sm font-light leading-relaxed mb-8 italic">
+                        «Потрясающая атмосфера и уровень сервиса! Делала сложное окрашивание в Sharm — результат превзошел все ожидания. Волосы живые, блестящие, цвет невероятно благородный.»
+                    </p>
+                    <div>
+                        <div class="text-[#E5C185] font-serif text-base">Алина М.</div>
+                        <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Усть-Каменогорск</div>
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-zinc-300 text-sm font-light leading-relaxed mb-8 italic">
+                        «Лучший салон в городе. Очень чисто, стильно, администраторы угощают превосходным кофе. Маникюр держится идеально без сколов. Отдельное спасибо за удобство с Kaspi Red.»
+                    </p>
+                    <div>
+                        <div class="text-[#E5C185] font-serif text-base">Динара К.</div>
+                        <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Усть-Каменогорск</div>
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 -->
+                <div class="bg-[#1C1C20] p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-zinc-300 text-sm font-light leading-relaxed mb-8 italic">
+                        «Хожу сюда на брови и ресницы. Мастера настоящие профессионалы своего дела, всегда чувствуют, что нужно клиенту. Очень ценю бережное отношение и качественные материалы.»
+                    </p>
+                    <div>
+                        <div class="text-[#E5C185] font-serif text-base">Карина С.</div>
+                        <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Усть-Каменогорск</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="py-16 px-6 bg-[#1C1C20] border-t border-white/5 text-center">
+        <div class="max-w-7xl mx-auto flex flex-col items-center justify-center space-y-6">
+            <a href="#" class="font-serif text-2xl tracking-widest text-[#E5C185]">SHARM</a>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">ust-kamenogorsk</p>
+            <a href="https://wa.me/77777487808?text=Здравствуйте!%20Хочу%20записаться%20в%20«Sharm»" target="_blank" class="inline-block border border-[#E5C185] text-[#E5C185] hover:bg-[#E5C185] hover:text-[#121214] px-8 py-3 text-xs tracking-widest uppercase transition-all duration-300">
+                Написать в WhatsApp
+            </a>
+            <p class="text-xs text-zinc-600 pt-8">© 2024 Sharm. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Скрипт для динамического изменения ссылки WhatsApp в зависимости от выбранного направления -->
+    <script>
+        const radioButtons = document.querySelectorAll('input[name="service_direction"]');
+        const whatsappBtn = document.getElementById('whatsapp-booking-btn');
+
+        radioButtons.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                const direction = e.target.value;
+                const encodedText = encodeURIComponent(`Здравствуйте! Подскажите пожалуйста свободные окошки по направлению «${direction}».`);
+                whatsappBtn.href = `https://wa.me/77777487808?text=${encodedText}`;
+            });
+        });
+    </script>
+</body>
+</html>
