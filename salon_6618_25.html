@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lava keratin studio — Премиум бьюти-студия в Усть-Каменогорске</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF8F5',
+                        chocolate: '#2C221E',
+                        terracotta: '#C86D51',
+                        'terracotta-dark': '#B05B41',
+                        sand: '#EFECE6',
+                        bordercolor: '#E5DFD5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-cream text-chocolate font-sans antialiased selection:bg-terracotta selection:text-white">
+
+    <!-- Навигация -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur-md border-b border-bordercolor transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl tracking-wide font-medium text-chocolate">
+                Lava <span class="italic font-normal text-terracotta">keratin studio</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-wide">
+                <a href="#services" class="hover:text-terracotta transition-colors">Услуги</a>
+                <a href="#about" class="hover:text-terracotta transition-colors">О студии</a>
+                <a href="#quiz" class="hover:text-terracotta transition-colors">Подбор ухода</a>
+                <a href="#reviews" class="hover:text-terracotta transition-colors">Отзывы</a>
+            </nav>
+
+            <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20записаться%20в%20«Lava%20keratin%20studio»" target="_blank" class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 text-xs uppercase tracking-widest text-white bg-terracotta rounded-full hover:bg-terracotta-dark transition-all duration-300 shadow-sm">
+                Записаться
+            </a>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden border-b border-bordercolor">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8">
+                <span class="inline-block text-xs uppercase tracking-[0.25em] text-terracotta font-medium px-3 py-1 bg-sand rounded-full">
+                    Премиум пространство красоты в Усть-Каменогорске
+                </span>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.15] text-chocolate">
+                    Искусство преображения <br><span class="italic font-normal">вашей естественной красоты</span>
+                </h1>
+                <p class="text-base sm:text-lg text-chocolate/80 max-w-xl font-light leading-relaxed">
+                    Безупречное качество процедур, забота о деталях и атмосфера абсолютного комфорта. Позвольте себе роскошь быть неотразимой каждый день.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-5 pt-2">
+                    <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20записаться%20в%20«Lava%20keratin%20studio»" target="_blank" class="inline-flex items-center justify-center px-8 py-4 text-sm tracking-widest uppercase text-white bg-terracotta rounded-full hover:bg-terracotta-dark transition-all duration-300 shadow-sm">
+                        Записаться в WhatsApp
+                    </a>
+                    <a href="#services" class="inline-flex items-center justify-center px-8 py-4 text-sm tracking-widest uppercase text-chocolate bg-transparent border border-chocolate/20 rounded-full hover:border-chocolate transition-all duration-300">
+                        Смотреть услуги
+                    </a>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-5 relative">
+                <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-sand shadow-xl">
+                    <!-- Использование качественного бьюти-изображения с Unsplash -->
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1000" alt="Lava keratin studio интерьер" class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700">
+                </div>
+                <!-- Декоративный элемент -->
+                <div class="absolute -bottom-6 -left-6 bg-sand p-6 rounded-xl border border-bordercolor hidden sm:block max-w-xs shadow-lg">
+                    <p class="font-serif text-lg italic text-chocolate">«Место, куда хочется возвращаться за уверенностью.»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: Почему выбирают нас -->
+    <section class="py-24 bg-sand/50 border-b border-bordercolor">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-medium">Философия сервиса</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-chocolate">Почему выбирают нас</h2>
+                <div class="w-12 h-0.5 bg-terracotta mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Фактор 1 -->
+                <div class="bg-cream p-8 rounded-2xl border border-bordercolor transition-all duration-300 hover:border-terracotta/50">
+                    <div class="w-12 h-12 rounded-full bg-sand flex items-center justify-center mb-6 text-terracotta font-serif text-xl">01</div>
+                    <h3 class="font-serif text-xl mb-3 text-chocolate">Строгая стерильность</h3>
+                    <p class="text-sm text-chocolate/70 font-light leading-relaxed">Медицинские стандарты дезинфекции, крафт-пакеты вскрываются исключительно при вас, одноразовые расходники.</p>
+                </div>
+                <!-- Фактор 2 -->
+                <div class="bg-cream p-8 rounded-2xl border border-bordercolor transition-all duration-300 hover:border-terracotta/50">
+                    <div class="w-12 h-12 rounded-full bg-sand flex items-center justify-center mb-6 text-terracotta font-serif text-xl">02</div>
+                    <h3 class="font-serif text-xl mb-3 text-chocolate">Премиум-материалы</h3>
+                    <p class="text-sm text-chocolate/70 font-light leading-relaxed">Используем сертифицированную продукцию люкс-сегмента из США, Европы и Японии для идеального результата.</p>
+                </div>
+                <!-- Фактор 3 -->
+                <div class="bg-cream p-8 rounded-2xl border border-bordercolor transition-all duration-300 hover:border-terracotta/50">
+                    <div class="w-12 h-12 rounded-full bg-sand flex items-center justify-center mb-6 text-terracotta font-serif text-xl">03</div>
+                    <h3 class="font-serif text-xl mb-3 text-chocolate">Индивидуальный подход</h3>
+                    <p class="text-sm text-chocolate/70 font-light leading-relaxed">Детальная диагностика и подбор состава, формы или оттенка персонально под ваши анатомические особенности.</p>
+                </div>
+                <!-- Фактор 4 -->
+                <div class="bg-cream p-8 rounded-2xl border border-bordercolor transition-all duration-300 hover:border-terracotta/50">
+                    <div class="w-12 h-12 rounded-full bg-sand flex items-center justify-center mb-6 text-terracotta font-serif text-xl">04</div>
+                    <h3 class="font-serif text-xl mb-3 text-chocolate">Удобная оплата</h3>
+                    <p class="text-sm text-chocolate/70 font-light leading-relaxed">Принимаем безналичный расчет через Kaspi QR, а также поддерживаем покупки в рассрочку и кредит через Kaspi Red.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные услуги -->
+    <section id="services" class="py-24 border-b border-bordercolor">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-medium">Направления студии</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-chocolate">Популярные услуги</h2>
+                <div class="w-12 h-0.5 bg-terracotta mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Услуга 1 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between transition-all duration-300 hover:bg-sand/70">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl text-chocolate">Кератиновое выпрямление</h3>
+                            <span class="text-terracotta font-semibold text-lg">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-chocolate/70 font-light leading-relaxed mb-8">
+                            Глубокое восстановление, абсолютная гладкость, зеркальный блеск и защита от пушистости на долгое время.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lava%20keratin%20studio»" target="_blank" class="w-full py-3.5 px-6 text-xs uppercase tracking-widest text-center text-chocolate bg-cream border border-chocolate/20 rounded-full hover:bg-terracotta hover:text-white hover:border-terracotta transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between transition-all duration-300 hover:bg-sand/70">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl text-chocolate">Ботокс для волос</h3>
+                            <span class="text-terracotta font-semibold text-lg">от 10 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-chocolate/70 font-light leading-relaxed mb-8">
+                            Интенсивное питание поврежденных прядей, уплотнение структуры и возвращение жизненной силы волосам.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lava%20keratin%20studio»" target="_blank" class="w-full py-3.5 px-6 text-xs uppercase tracking-widest text-center text-chocolate bg-cream border border-chocolate/20 rounded-full hover:bg-terracotta hover:text-white hover:border-terracotta transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between transition-all duration-300 hover:bg-sand/70">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl text-chocolate">Комбинированный маникюр</h3>
+                            <span class="text-terracotta font-semibold text-lg">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-chocolate/70 font-light leading-relaxed mb-8">
+                            Безупречная обработка кутикулы, укрепление ногтевой пластины и стойкое покрытие премиум-гелями.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lava%20keratin%20studio»" target="_blank" class="w-full py-3.5 px-6 text-xs uppercase tracking-widest text-center text-chocolate bg-cream border border-chocolate/20 rounded-full hover:bg-terracotta hover:text-white hover:border-terracotta transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between transition-all duration-300 hover:bg-sand/70">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl text-chocolate">Наращивание ресниц</h3>
+                            <span class="text-terracotta font-semibold text-lg">от 7 500 ₸</span>
+                        </div>
+                        <p class="text-sm text-chocolate/70 font-light leading-relaxed mb-8">
+                            Моделирование взгляда от классики до трендовых объемов. Легкость в носке и абсолютный комфорт век.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lava%20keratin%20studio»" target="_blank" class="w-full py-3.5 px-6 text-xs uppercase tracking-widest text-center text-chocolate bg-cream border border-chocolate/20 rounded-full hover:bg-terracotta hover:text-white hover:border-terracotta transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 5 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between transition-all duration-300 hover:bg-sand/70">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl text-chocolate">Архитектура бровей</h3>
+                            <span class="text-terracotta font-semibold text-lg">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-chocolate/70 font-light leading-relaxed mb-8">
+                            Профессиональное оформление, гармоничное окрашивание и долговременная укладка для идеальных линий.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lava%20keratin%20studio»" target="_blank" class="w-full py-3.5 px-6 text-xs uppercase tracking-widest text-center text-chocolate bg-cream border border-chocolate/20 rounded-full hover:bg-terracotta hover:text-white hover:border-terracotta transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 6 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between transition-all duration-300 hover:bg-sand/70">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl text-chocolate">Уход за лицом</h3>
+                            <span class="text-terracotta font-semibold text-lg">от 8 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-chocolate/70 font-light leading-relaxed mb-8">
+                            Современные протоколы очищения, глубокого увлажнения и омоложения кожи для здорового сияния.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Lava%20keratin%20studio»" target="_blank" class="w-full py-3.5 px-6 text-xs uppercase tracking-widest text-center text-chocolate bg-cream border border-chocolate/20 rounded-full hover:bg-terracotta hover:text-white hover:border-terracotta transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивный мини-блок: Быстрый подбор и запись -->
+    <section id="quiz" class="py-24 bg-sand/40 border-b border-bordercolor">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-cream p-8 sm:p-12 rounded-3xl border border-bordercolor shadow-sm text-center space-y-8">
+                <div class="space-y-3">
+                    <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-medium">Интерактивный сервис</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-chocolate">Быстрый подбор и запись</h2>
+                    <p class="text-chocolate/70 font-light text-sm max-w-md mx-auto">
+                        Выберите интересующее направление, и мы моментально перенаправим вас в WhatsApp для подбора удобного времени.
+                    </p>
+                </div>
+
+                <!-- Выбор направления -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Волосы" class="peer sr-only" checked>
+                        <div class="p-4 rounded-xl border border-bordercolor text-center text-sm font-medium transition-all duration-300 peer-checked:bg-terracotta peer-checked:text-white peer-checked:border-terracotta hover:border-chocolate/40">
+                            Волосы
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Ногти" class="peer sr-only">
+                        <div class="p-4 rounded-xl border border-bordercolor text-center text-sm font-medium transition-all duration-300 peer-checked:bg-terracotta peer-checked:text-white peer-checked:border-terracotta hover:border-chocolate/40">
+                            Ногти
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Ресницы и брови" class="peer sr-only">
+                        <div class="p-4 rounded-xl border border-bordercolor text-center text-sm font-medium transition-all duration-300 peer-checked:bg-terracotta peer-checked:text-white peer-checked:border-terracotta hover:border-chocolate/40">
+                            Ресницы и брови
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="direction" value="Косметология" class="peer sr-only">
+                        <div class="p-4 rounded-xl border border-bordercolor text-center text-sm font-medium transition-all duration-300 peer-checked:bg-terracotta peer-checked:text-white peer-checked:border-terracotta hover:border-chocolate/40">
+                            Косметология
+                        </div>
+                    </label>
+                </div>
+
+                <div class="pt-2">
+                    <a id="quiz-btn" href="https://wa.me/77057986618?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию%20по%20направлению:%20Волосы" target="_blank" class="inline-flex items-center justify-center px-10 py-4 text-xs uppercase tracking-widest text-white bg-terracotta rounded-full hover:bg-terracotta-dark transition-all duration-300 shadow-sm">
+                        Узнать свободные окошки в WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок отзывов -->
+    <section id="reviews" class="py-24 border-b border-bordercolor">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-medium">Мнения гостей</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-chocolate">Что говорят наши клиентки</h2>
+                <div class="w-12 h-0.5 bg-terracotta mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Отзыв 1 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between">
+                    <div class="space-y-4 mb-8">
+                        <div class="text-terracotta text-lg tracking-widest">★★★★★</div>
+                        <p class="text-chocolate/80 text-sm font-light leading-relaxed">
+                            «Делала кератиновое выпрямление у мастера в Lava studio — результат превзошел все ожидания! Волосы живые, гладкие, прошло уже больше двух месяцев, а эффект потрясающий. Очень приятная атмосфера в студии.»
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-base text-chocolate">Алина Смирнова</h4>
+                        <span class="text-xs text-chocolate/50">Усть-Каменогорск</span>
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between">
+                    <div class="space-y-4 mb-8">
+                        <div class="text-terracotta text-lg tracking-widest">★★★★★</div>
+                        <p class="text-chocolate/80 text-sm font-light leading-relaxed">
+                            «Постоянно хожу на маникюр и оформление бровей. Всегда стерильно, аккуратно и очень красиво. Отдельное спасибо за удобство оплаты через Kaspi Red — это огромный плюс для меня.»
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-base text-chocolate">Дильназ Каримова</h4>
+                        <span class="text-xs text-chocolate/50">Усть-Каменогорск</span>
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 -->
+                <div class="bg-sand/30 p-8 rounded-2xl border border-bordercolor flex flex-col justify-between">
+                    <div class="space-y-4 mb-8">
+                        <div class="text-terracotta text-lg tracking-widest">★★★★★</div>
+                        <p class="text-chocolate/80 text-sm font-light leading-relaxed">
+                            «Лучшая студия в городе! Делала наращивание ресниц перед важным событием. Мастер учла все пожелания, реснички носятся отлично, никакого дискомфорта. Сервис на высшем уровне.»
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-base text-chocolate">Елена Васильева</h4>
+                        <span class="text-xs text-chocolate/50">Усть-Каменогорск</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал (Footer) -->
+    <footer class="bg-sand/70 py-16 text-chocolate">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center border-b border-bordercolor pb-12">
+            <div class="space-y-4">
+                <a href="#" class="font-serif text-2xl tracking-wide font-medium text-chocolate">
+                    Lava <span class="italic font-normal text-terracotta">keratin studio</span>
+                </a>
+                <p class="text-sm text-chocolate/70 font-light max-w-sm">
+                    Премиальное пространство красоты в городе ust-kamenogorsk. Создаем безупречный образ с любовью к деталям.
+                </p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row md:justify-end items-start sm:items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <div class="text-sm text-chocolate/80 font-light">
+                    г. ust-kamenogorsk<br>
+                    <span class="text-xs text-chocolate/50">Ежедневно с 9:00 до 20:00</span>
+                </div>
+                <a href="https://wa.me/77057986618?text=Здравствуйте!%20Хочу%20записаться%20в%20«Lava%20keratin%20studio»" target="_blank" class="inline-flex items-center justify-center px-7 py-3 text-xs uppercase tracking-widest text-white bg-terracotta rounded-full hover:bg-terracotta-dark transition-all duration-300 shadow-sm">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-chocolate/50 font-light">
+            <p>© 2024 Lava keratin studio. Все права защищены.</p>
+            <p class="mt-4 sm:mt-0">ust-kamenogorsk, Kazakhstan</p>
+        </div>
+    </footer>
+
+    <!-- Скрипт для динамического изменения ссылки в блоке быстрого подбора -->
+    <script>
+        const radioButtons = document.querySelectorAll('input[name="direction"]');
+        const quizBtn = document.getElementById('quiz-btn');
+
+        radioButtons.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                const selectedDirection = e.target.value;
+                const encodedText = encodeURIComponent(`Здравствуйте! Подскажите пожалуйста свободные окошки на консультацию по направлению: ${selectedDirection}`);
+                quizBtn.href = `https://wa.me/77057986618?text=${encodedText}`;
+            });
+        });
+    </script>
+</body>
+</html>
