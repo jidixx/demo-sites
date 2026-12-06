@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Томирис — Пространство красоты в Усть-Каменогорске</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'powder': '#FDF6F6',
+                        'powder-dark': '#F5E6E6',
+                        'graphite': '#1F2937',
+                        'burgundy': '#881337',
+                        'burgundy-hover': '#700F2D',
+                        'sand': '#F9F1F1'
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FDF6F6;
+            color: #1F2937;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-[#FDF6F6] text-[#1F2937] antialiased selection:bg-[#881337] selection:text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#FDF6F6]/90 backdrop-blur-md border-b border-[#F5E6E6]">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl md:text-3xl tracking-wide text-[#881337] font-bold">
+                ТОМИРИС
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm uppercase tracking-widest font-medium text-[#1F2937]">
+                <a href="#services" class="hover:text-[#881337] transition-colors duration-300">Услуги</a>
+                <a href="#about" class="hover:text-[#881337] transition-colors duration-300">Преимущества</a>
+                <a href="#booking" class="hover:text-[#881337] transition-colors duration-300">Запись</a>
+                <a href="#reviews" class="hover:text-[#881337] transition-colors duration-300">Отзывы</a>
+            </nav>
+
+            <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20записаться%20в%20«Томирис»" target="_blank" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 border border-[#881337] text-[#881337] text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#881337] hover:text-white transition-all duration-300">
+                Связаться
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-44 md:pb-32 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="inline-block text-xs uppercase tracking-[0.25em] text-[#881337] font-semibold bg-[#F5E6E6] px-3.5 py-1.5 rounded-full">
+                    Премиум бьюти-пространство • Усть-Каменогорск
+                </span>
+                <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight text-[#1F2937]">
+                    Искусство вашей <br><span class="italic font-normal text-[#881337]">естественной</span> красоты
+                </h1>
+                <p class="text-base md:text-lg text-gray-600 font-light max-w-lg leading-relaxed">
+                    Индивидуальный подход, безупречный сервис и атмосфера абсолютного комфорта для тех, кто выбирает для себя лучшее.
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#booking" class="inline-flex items-center justify-center px-8 py-4 bg-[#881337] text-white text-sm uppercase tracking-widest font-semibold rounded-full shadow-lg shadow-[#881337]/10 hover:bg-[#700F2D] transition-all duration-300">
+                        Подобрать услугу
+                    </a>
+                    <a href="#services" class="inline-flex items-center justify-center px-8 py-4 border border-[#1F2937]/20 text-[#1F2937] text-sm uppercase tracking-widest font-semibold rounded-full hover:border-[#881337] hover:text-[#881337] transition-all duration-300">
+                        Наши цены
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="relative w-full aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl bg-[#F5E6E6]">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1000" alt="Салон красоты Томирис" class="w-full h-full object-cover filter brightness-95">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs border border-[#F5E6E6]">
+                    <p class="font-serif text-xl font-bold text-[#881337]">100%</p>
+                    <p class="text-xs text-gray-600 mt-1 uppercase tracking-wider">Безопасность, стерильность и премиальные материалы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-32 px-6 bg-[#F9F1F1]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <h2 class="font-serif text-3xl md:text-5xl font-bold text-[#1F2937]">Популярные услуги</h2>
+                <p class="text-gray-600 font-light">Выберите направление, чтобы подчеркнуть вашу индивидуальность</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-[#F5E6E6]">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-xl font-bold text-[#1F2937]">Уход за волосами</h3>
+                            <span class="text-[#881337] font-semibold text-sm">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-600 text-sm font-light leading-relaxed">
+                            Восстанавливающие уходы, глубокое питание, авторские стрижки и окрашивание любой сложности с сохранением качества волос.
+                        </p>
+                    </div>
+                    <div class="pt-8">
+                        <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Томирис»" target="_blank" class="w-full inline-flex items-center justify-center px-6 py-3 border border-[#881337] text-[#881337] text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#881337] hover:text-white transition-all duration-300">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-[#F5E6E6]">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-xl font-bold text-[#1F2937]">Маникюр и педикюр</h3>
+                            <span class="text-[#881337] font-semibold text-sm">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-600 text-sm font-light leading-relaxed">
+                            Безупречный комбинированный маникюр, укрепление ногтевой пластины, идеальное покрытие под кутикулу и спа-уход.
+                        </p>
+                    </div>
+                    <div class="pt-8">
+                        <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Томирис»" target="_blank" class="w-full inline-flex items-center justify-center px-6 py-3 border border-[#881337] text-[#881337] text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#881337] hover:text-white transition-all duration-300">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-[#F5E6E6]">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-xl font-bold text-[#1F2937]">Архитектура бровей</h3>
+                            <span class="text-[#881337] font-semibold text-sm">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-600 text-sm font-light leading-relaxed">
+                            Моделирование формы, профессиональное окрашивание краской или хной, долговременная укладка для выразительного взгляда.
+                        </p>
+                    </div>
+                    <div class="pt-8">
+                        <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Томирис»" target="_blank" class="w-full inline-flex items-center justify-center px-6 py-3 border border-[#881337] text-[#881337] text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#881337] hover:text-white transition-all duration-300">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-[#F5E6E6]">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-xl font-bold text-[#1F2937]">Наращивание ресниц</h3>
+                            <span class="text-[#881337] font-semibold text-sm">от 8 000 ₸</span>
+                        </div>
+                        <p class="text-gray-600 text-sm font-light leading-relaxed">
+                            Классическое наращивание и различные объемы. Эффектное обрамление глаз с учетом анатомических особенностей.
+                        </p>
+                    </div>
+                    <div class="pt-8">
+                        <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Томирис»" target="_blank" class="w-full inline-flex items-center justify-center px-6 py-3 border border-[#881337] text-[#881337] text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#881337] hover:text-white transition-all duration-300">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-[#F5E6E6]">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-xl font-bold text-[#1F2937]">Уходовая косметология</h3>
+                            <span class="text-[#881337] font-semibold text-sm">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-gray-600 text-sm font-light leading-relaxed">
+                            Программы глубокого очищения, пилинги, увлажняющие и омолаживающие комплексы для сияния и здоровья кожи лица.
+                        </p>
+                    </div>
+                    <div class="pt-8">
+                        <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Томирис»" target="_blank" class="w-full inline-flex items-center justify-center px-6 py-3 border border-[#881337] text-[#881337] text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#881337] hover:text-white transition-all duration-300">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between border border-[#F5E6E6]">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-xl font-bold text-[#1F2937]">Комплекс "Total Look"</h3>
+                            <span class="text-[#881337] font-semibold text-sm">от 18 000 ₸</span>
+                        </div>
+                        <p class="text-gray-600 text-sm font-light leading-relaxed">
+                            Одновременное выполнение нескольких процедур для максимальной экономии вашего времени без потери качества.
+                        </p>
+                    </div>
+                    <div class="pt-8">
+                        <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Томирис»" target="_blank" class="w-full inline-flex items-center justify-center px-6 py-3 border border-[#881337] text-[#881337] text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#881337] hover:text-white transition-all duration-300">
+                            Рассчитать стоимость
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="about" class="py-20 md:py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <h2 class="font-serif text-3xl md:text-5xl font-bold text-[#1F2937]">Почему выбирают нас</h2>
+                <p class="text-gray-600 font-light">Стандарты качества, которым доверяют</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Fact 1 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-[#F5E6E6] space-y-4">
+                    <div class="w-12 h-12 rounded-full bg-[#F5E6E6] flex items-center justify-center text-[#881337] font-serif font-bold text-xl">
+                        01
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#1F2937]">Строгая стерильность</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Медицинские стандарты обработки инструментов, крафт-пакеты вскрываются исключительно при вас.
+                    </p>
+                </div>
+
+                <!-- Fact 2 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-[#F5E6E6] space-y-4">
+                    <div class="w-12 h-12 rounded-full bg-[#F5E6E6] flex items-center justify-center text-[#881337] font-serif font-bold text-xl">
+                        02
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#1F2937]">Премиум-материалы</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Работаем только с проверенными мировыми брендами профессиональной косметики и расходников.
+                    </p>
+                </div>
+
+                <!-- Fact 3 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-[#F5E6E6] space-y-4">
+                    <div class="w-12 h-12 rounded-full bg-[#F5E6E6] flex items-center justify-center text-[#881337] font-serif font-bold text-xl">
+                        03
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#1F2937]">Индивидуальный подход</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Учитываем особенности вашей внешности, пожелания и стиль жизни для создания идеального результата.
+                    </p>
+                </div>
+
+                <!-- Fact 4 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-[#F5E6E6] space-y-4">
+                    <div class="w-12 h-12 rounded-full bg-[#F5E6E6] flex items-center justify-center text-[#881337] font-serif font-bold text-xl">
+                        04
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-[#1F2937]">Удобная оплата</h3>
+                    <p class="text-gray-600 text-sm font-light leading-relaxed">
+                        Принимаем безналичный расчет, а также доступны популярные сервисы Kaspi QR и Kaspi Red.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Booking Section -->
+    <section id="booking" class="py-20 md:py-32 px-6 bg-[#F9F1F1]">
+        <div class="max-w-4xl mx-auto bg-white rounded-[2.5rem] p-8 md:p-16 border border-[#F5E6E6] shadow-xl">
+            <div class="text-center max-w-xl mx-auto mb-12 space-y-4">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-[#1F2937]">Быстрый подбор и запись</h2>
+                <p class="text-gray-600 font-light text-sm md:text-base">Выберите интересующее направление, и мы подберем для вас удобное время в WhatsApp</p>
+            </div>
+
+            <form id="bookingForm" class="space-y-8" onsubmit="submitBooking(event)">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    
+                    <label class="relative flex items-center p-5 rounded-2xl border-2 border-[#F5E6E6] cursor-pointer hover:border-[#881337] transition-all group">
+                        <input type="radio" name="service_direction" value="Волосы" class="sr-only peer" checked>
+                        <span class="text-sm font-medium text-[#1F2937] peer-checked:text-[#881337]">Волосы</span>
+                        <div class="absolute right-5 w-5 h-5 rounded-full border-2 border-gray-300 peer-checked:border-[#881337] peer-checked:bg-[#881337] flex items-center justify-center">
+                            <div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+                        </div>
+                    </label>
+
+                    <label class="relative flex items-center p-5 rounded-2xl border-2 border-[#F5E6E6] cursor-pointer hover:border-[#881337] transition-all group">
+                        <input type="radio" name="service_direction" value="Ногти" class="sr-only peer">
+                        <span class="text-sm font-medium text-[#1F2937] peer-checked:text-[#881337]">Ногти</span>
+                        <div class="absolute right-5 w-5 h-5 rounded-full border-2 border-gray-300 peer-checked:border-[#881337] peer-checked:bg-[#881337] flex items-center justify-center">
+                            <div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+                        </div>
+                    </label>
+
+                    <label class="relative flex items-center p-5 rounded-2xl border-2 border-[#F5E6E6] cursor-pointer hover:border-[#881337] transition-all group">
+                        <input type="radio" name="service_direction" value="Ресницы и брови" class="sr-only peer">
+                        <span class="text-sm font-medium text-[#1F2937] peer-checked:text-[#881337]">Ресницы и брови</span>
+                        <div class="absolute right-5 w-5 h-5 rounded-full border-2 border-gray-300 peer-checked:border-[#881337] peer-checked:bg-[#881337] flex items-center justify-center">
+                            <div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+                        </div>
+                    </label>
+
+                    <label class="relative flex items-center p-5 rounded-2xl border-2 border-[#F5E6E6] cursor-pointer hover:border-[#881337] transition-all group">
+                        <input type="radio" name="service_direction" value="Косметология" class="sr-only peer">
+                        <span class="text-sm font-medium text-[#1F2937] peer-checked:text-[#881337]">Косметология</span>
+                        <div class="absolute right-5 w-5 h-5 rounded-full border-2 border-gray-300 peer-checked:border-[#881337] peer-checked:bg-[#881337] flex items-center justify-center">
+                            <div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+                        </div>
+                    </label>
+
+                </div>
+
+                <div class="text-center pt-4">
+                    <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center px-10 py-4 bg-[#881337] text-white text-sm uppercase tracking-widest font-semibold rounded-full shadow-lg shadow-[#881337]/10 hover:bg-[#700F2D] transition-all duration-300">
+                        Узнать свободные окошки в WhatsApp
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-20 md:py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <h2 class="font-serif text-3xl md:text-5xl font-bold text-[#1F2937]">Отзывы наших клиентов</h2>
+                <p class="text-gray-600 font-light">То, что говорят о нас гости пространства «Томирис»</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-[#F5E6E6] flex flex-col justify-between space-y-6">
+                    <p class="text-gray-600 text-sm font-light leading-relaxed italic">
+                        «Потрясающее место! Атмосфера спокойствия и уюта с первой минуты. Делала окрашивание волос, результат превзошел все ожидания. Мастер учла все пожелания, волосы живые и блестящие.»
+                    </p>
+                    <div class="flex items-center space-x-4 pt-4 border-t border-[#F5E6E6]">
+                        <div class="w-10 h-10 rounded-full bg-[#F5E6E6] flex items-center justify-center text-[#881337] font-serif font-bold">
+                            А
+                        </div>
+                        <div>
+                            <h4 class="font-serif font-bold text-sm text-[#1F2937]">Алия Касымова</h4>
+                            <p class="text-xs text-gray-500">Услуга: Волосы</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-[#F5E6E6] flex flex-col justify-between space-y-6">
+                    <p class="text-gray-600 text-sm font-light leading-relaxed italic">
+                        «Хожу в «Томирис» на маникюр и брови. Очень ценю чистоту, стерильность и высокий уровень сервиса. Всегда угощают вкусным кофе, а качество работы держится идеально долго.»
+                    </p>
+                    <div class="flex items-center space-x-4 pt-4 border-t border-[#F5E6E6]">
+                        <div class="w-10 h-10 rounded-full bg-[#F5E6E6] flex items-center justify-center text-[#881337] font-serif font-bold">
+                            Д
+                        </div>
+                        <div>
+                            <h4 class="font-serif font-bold text-sm text-[#1F2937]">Динара Смагулова</h4>
+                            <p class="text-xs text-gray-500">Услуга: Ногти и брови</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-[#F5E6E6] flex flex-col justify-between space-y-6">
+                    <p class="text-gray-600 text-sm font-light leading-relaxed italic">
+                        «Долго искала своего косметолога в Усть-Каменогорске и наконец нашла. Профессиональный подход, деликатные процедуры и очень приятная обстановка. Обязательно вернусь еще!»
+                    </p>
+                    <div class="flex items-center space-x-4 pt-4 border-t border-[#F5E6E6]">
+                        <div class="w-10 h-10 rounded-full bg-[#F5E6E6] flex items-center justify-center text-[#881337] font-serif font-bold">
+                            Е
+                        </div>
+                        <div>
+                            <h4 class="font-serif font-bold text-sm text-[#1F2937]">Елена Петрова</h4>
+                            <p class="text-xs text-gray-500">Услуга: Косметология</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1F2937] text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
+            <div class="space-y-4">
+                <span class="font-serif text-3xl tracking-wide text-white font-bold">
+                    ТОМИРИС
+                </span>
+                <p class="text-gray-400 text-sm font-light">
+                    Пространство красоты в городе ust-kamenogorsk. Создаем ваш безупречный образ каждый день.
+                </p>
+            </div>
+
+            <div class="flex flex-col space-y-2 text-sm text-gray-300 font-light md:items-center">
+                <p class="uppercase tracking-widest text-xs text-gray-400 font-semibold mb-1">Контакты</p>
+                <p>г. Усть-Каменогорск</p>
+                <a href="https://wa.me/77054160855" target="_blank" class="hover:text-white transition-colors">+7 (705) 416-08-55</a>
+            </div>
+
+            <div class="flex md:justify-end">
+                <a href="https://wa.me/77054160855?text=Здравствуйте!%20Хочу%20записаться%20в%20«Томирис»" target="_blank" class="inline-flex items-center justify-center px-8 py-4 bg-[#881337] text-white text-xs uppercase tracking-widest font-semibold rounded-full hover:bg-[#700F2D] transition-all duration-300">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-gray-800 text-center text-xs text-gray-500">
+            &copy; 2026 Томирис (ust-kamenogorsk). Все права защищены.
+        </div>
+    </footer>
+
+    <!-- Script for interactive booking redirection -->
+    <script>
+        function submitBooking(event) {
+            event.preventDefault();
+            const selectedRadio = document.querySelector('input[name="service_direction"]:checked');
+            const direction = selectedRadio ? selectedRadio.value : 'консультацию';
+            const text = `Здравствуйте! Подскажите пожалуйста свободные окошки на ${direction}.`;
+            const encodedText = encodeURIComponent(text);
+            const whatsappUrl = `https://wa.me/77054160855?text=${encodedText}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
