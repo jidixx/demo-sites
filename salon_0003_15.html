@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зангар — Премиальный салон красоты в Усть-Каменогорске</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#121214',
+                        cardDark: '#1C1C20',
+                        champagne: '#E5C185',
+                        champagneHover: '#d4ad6e',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #121214;
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-white antialiased selection:bg-champagne selection:text-darkBg">
+
+    <!-- Шапка / Навигация -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-darkBg/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl md:text-3xl tracking-widest text-champagne">
+                З А Н Г А Р
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm tracking-wider uppercase text-gray-300">
+                <a href="#services" class="hover:text-champagne transition-colors duration-300">Услуги</a>
+                <a href="#booking" class="hover:text-champagne transition-colors duration-300">Запись</a>
+                <a href="#about" class="hover:text-champagne transition-colors duration-300">О нас</a>
+                <a href="#reviews" class="hover:text-champagne transition-colors duration-300">Отзывы</a>
+            </div>
+            <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20записаться%20в%20«Зангар»" target="_blank" class="hidden sm:inline-flex items-center px-6 py-2.5 border border-champagne text-champagne text-xs uppercase tracking-widest rounded-none hover:bg-champagne hover:text-darkBg transition-all duration-300">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(229,193,133,0.05)_0,transparent_70%)] pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto text-center z-10">
+            <span class="text-champagne text-xs uppercase tracking-[0.3em] block mb-4">Премиальное пространство красоты</span>
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-light tracking-wide mb-6 leading-tight">
+                Искусство подчеркивать <br><span class="italic text-champagne">вашу индивидуальность</span>
+            </h1>
+            <p class="text-gray-400 text-base sm:text-lg font-light max-w-2xl mx-auto mb-10 tracking-wide">
+                Салон красоты «Зангар» в Усть-Каменогорске — это безупречный сервис, высокая эстетика и забота о вашей внешности на самом глубоком уровне.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-champagne text-darkBg font-medium text-xs uppercase tracking-widest hover:bg-champagneHover transition-all duration-300">
+                    Выбрать услугу
+                </a>
+                <a href="#booking" class="w-full sm:w-auto px-8 py-4 border border-white/20 text-white font-medium text-xs uppercase tracking-widest hover:border-champagne hover:text-champagne transition-all duration-300">
+                    Подобрать время
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные услуги -->
+    <section id="services" class="py-24 px-6 bg-darkBg border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.3em] block mb-3">Направления</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-light">Популярные услуги</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Услуга 1 -->
+                <div class="bg-cardDark p-8 flex flex-col justify-between border border-white/5 hover:border-champagne/30 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light">Премиальный уход за волосами</h3>
+                            <span class="text-champagne font-medium tracking-wide">от 12 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                            Глубокое восстановление, питание и ослепительный зеркальный блеск прядей с использованием элитных составов.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Зангар»" target="_blank" class="w-full py-3 bg-white/5 hover:bg-champagne hover:text-darkBg text-white text-xs uppercase tracking-widest text-center transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div class="bg-cardDark p-8 flex flex-col justify-between border border-white/5 hover:border-champagne/30 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light">Сложное окрашивание</h3>
+                            <span class="text-champagne font-medium tracking-wide">от 25 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                            AirTouch, шатуш или балаяж с сохранением качества волос. Благородные переливы и мягкие переходы оттенков.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Зангар»" target="_blank" class="w-full py-3 bg-white/5 hover:bg-champagne hover:text-darkBg text-white text-xs uppercase tracking-widest text-center transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div class="bg-cardDark p-8 flex flex-col justify-between border border-white/5 hover:border-champagne/30 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light">Маникюр с покрытием</h3>
+                            <span class="text-champagne font-medium tracking-wide">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                            Безупречный комбинированный или аппаратный маникюр, выравнивание ногтевой пластины и стойкое покрытие премиум-гелями.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Зангар»" target="_blank" class="w-full py-3 bg-white/5 hover:bg-champagne hover:text-darkBg text-white text-xs uppercase tracking-widest text-center transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div class="bg-cardDark p-8 flex flex-col justify-between border border-white/5 hover:border-champagne/30 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light">Архитектура бровей</h3>
+                            <span class="text-champagne font-medium tracking-wide">от 6 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                            Моделирование идеальной формы, гармонично подчеркивающей черты лица, окрашивание и долговременная укладка.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Зангар»" target="_blank" class="w-full py-3 bg-white/5 hover:bg-champagne hover:text-darkBg text-white text-xs uppercase tracking-widest text-center transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 5 -->
+                <div class="bg-cardDark p-8 flex flex-col justify-between border border-white/5 hover:border-champagne/30 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light">Ламинирование ресниц</h3>
+                            <span class="text-champagne font-medium tracking-wide">от 9 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                            Натуральный изгиб, глубокий цвет и питание ресниц полезными компонентами для выразительного и открытого взгляда.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Зангар»" target="_blank" class="w-full py-3 bg-white/5 hover:bg-champagne hover:text-darkBg text-white text-xs uppercase tracking-widest text-center transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Услуга 6 -->
+                <div class="bg-cardDark p-8 flex flex-col justify-between border border-white/5 hover:border-champagne/30 transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-light">Уходовая косметология</h3>
+                            <span class="text-champagne font-medium tracking-wide">от 15 000 ₸</span>
+                        </div>
+                        <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                            Программы глубокого очищения, увлажнения и лифтинга кожи лица для мгновенного сияния и тонуса.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Зангар»" target="_blank" class="w-full py-3 bg-white/5 hover:bg-champagne hover:text-darkBg text-white text-xs uppercase tracking-widest text-center transition-all duration-300">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Почему выбирают нас -->
+    <section id="about" class="py-24 px-6 bg-cardDark/40 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.3em] block mb-3">Преимущества</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-light">Почему выбирают нас</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Фактор 1 -->
+                <div class="p-8 bg-cardDark border border-white/5">
+                    <span class="text-champagne font-serif text-4xl block mb-4">01</span>
+                    <h3 class="font-serif text-xl mb-3">Безупречная стерильность</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Медицинские стандарты стерилизации инструментов, крафт-пакеты вскрываются исключительно при вас.
+                    </p>
+                </div>
+
+                <!-- Фактор 2 -->
+                <div class="p-8 bg-cardDark border border-white/5">
+                    <span class="text-champagne font-serif text-4xl block mb-4">02</span>
+                    <h3 class="font-serif text-xl mb-3">Премиум-материалы</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Работаем с ведущими мировыми брендами профессиональной косметики люкс-сегмента.
+                    </p>
+                </div>
+
+                <!-- Фактор 3 -->
+                <div class="p-8 bg-cardDark border border-white/5">
+                    <span class="text-champagne font-serif text-4xl block mb-4">03</span>
+                    <h3 class="font-serif text-xl mb-3">Индивидуальный подход</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Тщательный подбор процедур и домашнего ухода с учетом особенностей вашей внешности и стиля.
+                    </p>
+                </div>
+
+                <!-- Фактор 4 -->
+                <div class="p-8 bg-cardDark border border-white/5">
+                    <span class="text-champagne font-serif text-4xl block mb-4">04</span>
+                    <h3 class="font-serif text-xl mb-3">Удобная оплата</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Безналичный расчет, быстрый Kaspi QR и возможность покупки услуг в рассрочку через Kaspi Red.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивный мини-блок: Быстрый подбор и запись -->
+    <section id="booking" class="py-24 px-6 bg-darkBg border-t border-white/5">
+        <div class="max-w-3xl mx-auto bg-cardDark border border-white/5 p-8 sm:p-12 text-center">
+            <span class="text-champagne text-xs uppercase tracking-[0.3em] block mb-3">Онлайн-запрос</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-light mb-4">Быстрый подбор и запись</h2>
+            <p class="text-gray-400 text-sm font-light mb-8 max-w-lg mx-auto">
+                Выберите интересующее направление, и мы моментально подберем для вас комфортное время визита в WhatsApp.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
+                <button type="button" onclick="selectCategory(this, 'Волосы')" class="category-btn py-3 px-4 bg-darkBg border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-champagne hover:text-champagne transition-all duration-300 focus:outline-none">
+                    Волосы
+                </button>
+                <button type="button" onclick="selectCategory(this, 'Ногти')" class="category-btn py-3 px-4 bg-darkBg border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-champagne hover:text-champagne transition-all duration-300 focus:outline-none">
+                    Ногти
+                </button>
+                <button type="button" onclick="selectCategory(this, 'Ресницы и брови')" class="category-btn py-3 px-4 bg-darkBg border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-champagne hover:text-champagne transition-all duration-300 focus:outline-none">
+                    Брови / Ресницы
+                </button>
+                <button type="button" onclick="selectCategory(this, 'Косметология')" class="category-btn py-3 px-4 bg-darkBg border border-white/10 text-xs uppercase tracking-wider text-gray-300 hover:border-champagne hover:text-champagne transition-all duration-300 focus:outline-none">
+                    Косметология
+                </button>
+            </div>
+
+            <a id="whatsapp-booking-btn" href="https://wa.me/77021540003?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" class="inline-block w-full sm:w-auto px-10 py-4 bg-champagne text-darkBg font-medium text-xs uppercase tracking-widest hover:bg-champagneHover transition-all duration-300">
+                Узнать свободные окошки в WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="py-24 px-6 bg-cardDark/40 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-champagne text-xs uppercase tracking-[0.3em] block mb-3">Реальные мнения</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-light">Отзывы клиентов</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Отзыв 1 -->
+                <div class="bg-cardDark p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed italic mb-6">
+                        «Потрясающий салон! Делала сложное окрашивание у мастера. Результат превзошел все ожидания — волосы живые, мягкие, цвет невероятно благородный. Очень уютная атмосфера и сервис на высшем уровне.»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-lg text-champagne">Алина М.</h4>
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">Усть-Каменогорск</span>
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 -->
+                <div class="bg-cardDark p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed italic mb-6">
+                        «Постоянно хожу на маникюр и оформление бровей в "Зангар". Всегда идеальная чистота, чай, приятная музыка и потрясающий результат. Отдельный плюс за возможность оплатить через Kaspi Red.»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-lg text-champagne">Динара К.</h4>
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">Усть-Каменогорск</span>
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 -->
+                <div class="bg-cardDark p-8 border border-white/5 flex flex-col justify-between">
+                    <p class="text-gray-300 text-sm font-light leading-relaxed italic mb-6">
+                        «Была на уходовой процедуре для лица. Мастер подобрала программу идеально под мой тип кожи. Эффект сияния держался очень долго. Обязательно вернусь снова!»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-lg text-champagne">Камила С.</h4>
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">Усть-Каменогорск</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="bg-darkBg border-t border-white/5 py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+            <div>
+                <a href="#" class="font-serif text-2xl tracking-widest text-champagne block mb-2">
+                    З А Н Г А Р
+                </a>
+                <p class="text-gray-400 text-xs tracking-wider uppercase">
+                    г. Усть-Каменогорск, салон красоты
+                </p>
+            </div>
+
+            <div class="text-gray-400 text-xs font-light tracking-wide">
+                &copy; 2026 Зангар. Все права защищены.
+            </div>
+
+            <div>
+                <a href="https://wa.me/77021540003?text=Здравствуйте!%20Хочу%20узнать%20подробности" target="_blank" class="inline-flex items-center px-6 py-3 border border-champagne text-champagne text-xs uppercase tracking-widest hover:bg-champagne hover:text-darkBg transition-all duration-300">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт для интерактивного выбора направления -->
+    <script>
+        function selectCategory(button, categoryName) {
+            // Убираем активный класс со всех кнопок
+            const buttons = document.querySelectorAll('.category-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-champagne', 'text-champagne', 'bg-white/5');
+            });
+            
+            // Добавляем активный класс выбранной кнопке
+            button.classList.add('border-champagne', 'text-champagne', 'bg-white/5');
+            
+            // Меняем ссылку в кнопке WhatsApp
+            const waButton = document.getElementById('whatsapp-booking-btn');
+            const encodedText = encodeURIComponent(`Здравствуйте! Подскажите пожалуйста свободные окошки на процедуру в направление: ${categoryName}.`);
+            waButton.href = `https://wa.me/77021540003?text=${encodedText}`;
+        }
+    </script>
+</body>
+</html>
