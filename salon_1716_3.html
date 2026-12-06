@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTRAMARINE — Студия красоты премиум-класса в Усть-Каменогорске</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ultramarine: {
+                            DEFAULT: '#1e3a8a',
+                            dark: '#0f172a',
+                            light: '#3b82f6',
+                            accent: '#60a5fa',
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#f3e5ab',
+                            dark: '#aa820a'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-gold selection:text-slate-950">
+
+    <!-- Шапка -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold tracking-widest text-white flex items-center gap-2">
+                <span class="text-gold">ULTRA</span>MARINE
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#services" class="hover:text-gold transition">Услуги и цены</a>
+                <a href="#masters" class="hover:text-gold transition">Мастера</a>
+                <a href="#reviews" class="hover:text-gold transition">Отзывы</a>
+                <a href="#contacts" class="hover:text-gold transition">Контакты</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20ULTRAMARINE" class="hidden sm:inline-block bg-gold hover:bg-gold-light text-slate-950 font-semibold px-5 py-2.5 rounded-full text-sm transition shadow-lg shadow-gold/20">
+                    Записаться
+                </a>
+                <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white text-2xl focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Мобильное меню -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#services" class="block text-slate-300 hover:text-gold py-2">Услуги и цены</a>
+            <a href="#masters" class="block text-slate-300 hover:text-gold py-2">Мастера</a>
+            <a href="#reviews" class="block text-slate-300 hover:text-gold py-2">Отзывы</a>
+            <a href="#contacts" class="block text-slate-300 hover:text-gold py-2">Контакты</a>
+            <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B2%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20ULTRAMARINE" class="block text-center bg-gold text-slate-950 font-semibold py-3 rounded-xl mt-4">Записаться в WhatsApp</a>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden flex items-center justify-center">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-ultramarine/40 via-slate-950 to-slate-950 -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/80 border border-slate-800 text-gold text-xs md:text-sm font-medium mb-6 backdrop-blur">
+                <i class="fa-solid fa-gem text-xs"></i> Премиум студия красоты в Усть-Каменогорске
+            </div>
+            
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 uppercase">
+                Подчеркни свою <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold to-gold-dark">неповторимость</span>
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-400 mb-10">
+                Пространство эстетики, где профессионализм мастеров встречается с премиальным сервисом. Подарите себе безупречный уход в сердце Усть-Каменогорска.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20ULTRAMARINE" class="w-full sm:w-auto bg-gold hover:bg-gold-light text-slate-950 font-bold px-8 py-4 rounded-xl transition shadow-xl shadow-gold/10 flex items-center justify-center gap-3">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Записаться онлайн
+                </a>
+                <a href="#services" class="w-full sm:w-auto bg-slate-900/80 hover:bg-slate-800 border border-slate-800 text-white font-medium px-8 py-4 rounded-xl transition flex items-center justify-center gap-2">
+                    Смотреть услуги <i class="fa-solid fa-arrow-down text-xs"></i>
+                </a>
+            </div>
+
+            <!-- Преимущества под главным экраном -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-20 pt-12 border-t border-slate-900 text-left">
+                <div class="bg-slate-900/40 p-4 rounded-2xl border border-slate-900">
+                    <div class="text-gold text-2xl font-bold mb-1">100%</div>
+                    <div class="text-xs text-slate-400">Стерильность и безопасность</div>
+                </div>
+                <div class="bg-slate-900/40 p-4 rounded-2xl border border-slate-900">
+                    <div class="text-gold text-2xl font-bold mb-1">ТОП-5</div>
+                    <div class="text-xs text-slate-400">Мастеров города</div>
+                </div>
+                <div class="bg-slate-900/40 p-4 rounded-2xl border border-slate-900">
+                    <div class="text-gold text-2xl font-bold mb-1">Премиум</div>
+                    <div class="text-xs text-slate-400">Материалы люкс-класса</div>
+                </div>
+                <div class="bg-slate-900/40 p-4 rounded-2xl border border-slate-900">
+                    <div class="text-gold text-2xl font-bold mb-1">Kaspi</div>
+                    <div class="text-xs text-slate-400">QR и рассрочка Red</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Прайс-лист услуг -->
+    <section id="services" class="py-20 bg-slate-900/50 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Услуги и цены</h2>
+                <p class="text-slate-400">Выберите процедуру и запишитесь в несколько кликов</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Услуга 1 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between hover:border-slate-700 transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold text-white">Комбинированный маникюр + покрытие</h3>
+                            <span class="text-gold font-bold text-lg">8 500 ₸</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-4">Снятие старого материала, аппаратный/комби маникюр, выравнивание, покрытие гель-лак.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800/80">
+                        <span class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-regular fa-clock"></i> ~ 1 ч. 30 мин.</span>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BD%D0%B8%D0%BA%D1%8E%D1%80" class="text-xs bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium px-4 py-2 rounded-lg transition">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between hover:border-slate-700 transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold text-white">Стрижка и укладка волос</h3>
+                            <span class="text-gold font-bold text-lg">9 000 ₸</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-4">Консультация стилиста, мытье головы, салонный уход, модельная стрижка и укладка по форме.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800/80">
+                        <span class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-regular fa-clock"></i> ~ 1 ч.</span>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%A1%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%20%D0%B8%20%D1%83%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D1%83" class="text-xs bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium px-4 py-2 rounded-lg transition">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between hover:border-slate-700 transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold text-white">Окрашивание волос (сложное)</h3>
+                            <span class="text-gold font-bold text-lg">25 000 ₸</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-4">AirTouch, Shatush, Balayage любой сложности на премиальных материалах с защитой волос.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800/80">
+                        <span class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-regular fa-clock"></i> ~ 3-4 ч.</span>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%A1%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D0%B5%20%D0%BE%D0%BA%D1%80%D0%B0%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5" class="text-xs bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium px-4 py-2 rounded-lg transition">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between hover:border-slate-700 transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold text-white">Архитектура и ламинирование бровей</h3>
+                            <span class="text-gold font-bold text-lg">7 000 ₸</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-4">Коррекция формы, долговременная укладка, окрашивание краской/хной и глубокий уход.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800/80">
+                        <span class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-regular fa-clock"></i> ~ 1 ч.</span>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%9B%D0%B0%D0%BC%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B1%D1%80%D0%BE%D0%B2%D0%B5%D0%B9" class="text-xs bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium px-4 py-2 rounded-lg transition">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Услуга 5 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between hover:border-slate-700 transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold text-white">Наращивание ресниц (Классика/Объем)</h3>
+                            <span class="text-gold font-bold text-lg">10 000 ₸</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-4">Безонекомфортная процедура, подбор эффекта и изгиба индивидуально под разрез глаз.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800/80">
+                        <span class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-regular fa-clock"></i> ~ 2 ч.</span>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%9D%D0%B0%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B5%D1%81%D0%BD%D0%B8%D1%86" class="text-xs bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium px-4 py-2 rounded-lg transition">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Услуга 6 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between hover:border-slate-700 transition">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold text-white">Уходовая программа для лица "Сияние"</h3>
+                            <span class="text-gold font-bold text-lg">14 000 ₸</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-4">Глубокое очищение, пилинг по типу кожи, массаж лица и альгинатная маска. Мгновенный результат.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800/80">
+                        <span class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-regular fa-clock"></i> ~ 1 ч. 15 мин.</span>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%A3%D1%85%D0%BE%D0%B4%20%D0%B7%D0%B0%20%D0%BB%D0%B8%D1%86%D0%BE%D0%BC" class="text-xs bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium px-4 py-2 rounded-lg transition">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Команда мастеров -->
+    <section id="masters" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Наши мастера</h2>
+                <p class="text-slate-400">Профессионалы с многолетним опытом, влюбленные в свое дело</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Мастер 1 -->
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+                    <div class="h-72 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600" alt="Мастер" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <span class="text-gold text-xs font-semibold tracking-wider uppercase">Топ-стилист по волосам</span>
+                            <h3 class="text-xl font-bold text-white mt-1 mb-2">Алина Смирнова</h3>
+                            <p class="text-slate-400 text-sm mb-4">Опыт: 8 лет. Специалист по сложным окрашиваниям и современным стрижкам.</p>
+                        </div>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%90%D0%BB%D0%B8%D0%BD%D0%B5" class="w-full bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium py-2.5 rounded-xl transition text-center text-sm">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Мастер 2 -->
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+                    <div class="h-72 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=600" alt="Мастер" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <span class="text-gold text-xs font-semibold tracking-wider uppercase">Мастер ногтевого сервиса</span>
+                            <h3 class="text-xl font-bold text-white mt-1 mb-2">Дильназ Каримова</h3>
+                            <p class="text-slate-400 text-sm mb-4">Опыт: 5 лет. Идеальный ровный срез, укрепление и безупречное покрытие.</p>
+                        </div>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%94%D0%B8%D0%BB%D0%BD%D0%B0%D0% картина" class="w-full bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium py-2.5 rounded-xl transition text-center text-sm">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Мастер 3 -->
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+                    <div class="h-72 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=600" alt="Мастер" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <span class="text-gold text-xs font-semibold tracking-wider uppercase">Бровист-лэшмейкер</span>
+                            <h3 class="text-xl font-bold text-white mt-1 mb-2">Елена Ким</h3>
+                            <p class="text-slate-400 text-sm mb-4">Опыт: 6 лет. Создание гармоничного взгляда, который подчеркнет вашу естественность.</p>
+                        </div>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%95%D0%BB%D0%B5%D0%BD%D0%B5" class="w-full bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium py-2.5 rounded-xl transition text-center text-sm">Записаться</a>
+                    </div>
+                </div>
+
+                <!-- Мастер 4 -->
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+                    <div class="h-72 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&q=80&w=600" alt="Мастер" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <span class="text-gold text-xs font-semibold tracking-wider uppercase">Косметолог-эстетист</span>
+                            <h3 class="text-xl font-bold text-white mt-1 mb-2">София Павлова</h3>
+                            <p class="text-slate-400 text-sm mb-4">Опыт: 7 лет. Медицинское образование, профессиональный подход к здоровью кожи.</p>
+                        </div>
+                        <a href="https://wa.me/77779971716?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%83%20%D0%A1%D0%BE%D1%84%D0%B8%D0%B5" class="w-full bg-slate-800 hover:bg-gold hover:text-slate-950 text-white font-medium py-2.5 rounded-xl transition text-center text-sm">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок отзывов -->
+    <section id="reviews" class="py-20 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Отзывы клиентов</h2>
+                <p class="text-slate-400">Что говорят о нас те, кто уже доверил нам свою красоту</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Отзыв 1 -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold text-sm mb-4">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm mb-6 leading-relaxed">"Потрясающая студия! Делала сложное окрашивание у Алины — результат превзошел все ожидания. Волосы живые, блестящие, цвет невероятный. Атмосфера очень уютная, угостили вкусным кофе."</p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
+                        <div class="w-10 h-10 rounded-full bg-ultramarine flex items-center justify-center font-bold text-white">К</div>
+                        <div>
+                            <div class="font-semibold text-sm text-white">Камила Рахимова</div>
+                            <div class="text-xs text-slate-500">Усть-Каменогорск</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold text-sm mb-4">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm mb-6 leading-relaxed">"Хожу к Дильназу на маникюр уже полгода. Ногти носятся идеально, никаких сколов. Очень ценю чистоту инструментов и скорость работы. Удобно, что можно рассчитаться через Kaspi Red."</p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
+                        <div class="w-10 h-10 rounded-full bg-ultramarine flex items-center justify-center font-bold text-white">М</div>
+                        <div>
+                            <div class="font-semibold text-sm text-white">Марина Жданова</div>
+                            <div class="text-xs text-slate-500">Усть-Каменогорск</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold text-sm mb-4">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm mb-6 leading-relaxed">"Делала уходовую процедуру для лица у Софии. Кожа после сеанса сияет, расслабилась невероятно. Сервис на высшем уровне, обязательно вернусь еще раз!"</p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
+                        <div class="w-10 h-10 rounded-full bg-ultramarine flex items-center justify-center font-bold text-white">А</div>
+                        <div>
+                            <div class="font-semibold text-sm text-white">Анастасия Ткаченко</div>
+                            <div class="text-xs text-slate-500">Усть-Каменогорск</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал и контакты -->
+    <footer id="contacts" class="bg-slate-950 border-t border-slate-900 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-16">
+                <!-- О студии -->
+                <div class="md:col-span-1">
+                    <a href="#" class="text-2xl font-bold tracking-widest text-white flex items-center gap-2 mb-4">
+                        <span class="text-gold">ULTRA</span>MARINE
+                    </a>
+                    <p class="text-slate-400 text-sm mb-4">Премиальная студия красоты в Усть-Каменогорске. Ваш безупречный стиль и уверенность каждый день.</p>
+                </div>
+
+                <!-- Навигация -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Меню</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#services" class="hover:text-gold transition">Услуги и цены</a></li>
+                        <li><a href="#masters" class="hover:text-gold transition">Мастера</a></li>
+                        <li><a href="#reviews" class="hover:text-gold transition">Отзывы</a></li>
+                        <li><a href="#contacts" class="hover:text-gold transition">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <!-- Контакты -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Контакты</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+                            <span>г. Усть-Каменогорск, ул. Казахстан, 59</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-gold"></i>
+                            <span>+7 (777) 997-17-16</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-clock text-gold"></i>
+                            <span>Ежедневно с 09:00 до 20:00</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Оплата Kaspi -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Способы оплаты</h4>
+                    <p class="text-slate-400 text-sm mb-4">Принимаем к оплате банковские карты, а также:</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-red-600 text-white font-bold text-xs px-3 py-1.5 rounded-lg">Kaspi QR</span>
+                        <span class="bg-red-600 text-white font-bold text-xs px-3 py-1.5 rounded-lg">Kaspi Red</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-900 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
+                <p>&copy; 2024 ULTRAMARINE. Все права защищены.</p>
+                <p class="mt-2 sm:mt-0">Студия красоты в Усть-Каменогорске</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт для мобильного меню -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Закрытие меню при клике на ссылку
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
