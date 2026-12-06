@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpe Diem — Студия красоты премиум-класса в Усть-Каменогорске</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA820A',
+                        },
+                        dark: {
+                            DEFAULT: '#121212',
+                            card: '#1A1A1A',
+                            border: '#2C2C2C'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #121212;
+            color: #E5E5E5;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-black">
+
+    <!-- Шапка -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-dark/80 backdrop-blur-md border-b border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl tracking-wider text-gold font-bold">
+                CARPE DIEM
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="#services" class="hover:text-gold transition-colors">Услуги и цены</a>
+                <a href="#masters" class="hover:text-gold transition-colors">Мастера</a>
+                <a href="#reviews" class="hover:text-gold transition-colors">Отзывы</a>
+                <a href="#contacts" class="hover:text-gold transition-colors">Контакты</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                   class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-black bg-gold hover:bg-gold-light transition-all rounded-full">
+                    Онлайн-запись
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1920" 
+                 alt="Интерьер студии красоты Carpe Diem" 
+                 class="w-full h-full object-cover opacity-30 scale-105 animate-pulse duration-[10000ms]">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/60 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-20">
+            <span class="inline-block text-gold text-xs sm:text-sm font-semibold tracking-[0.3em] uppercase mb-4 px-4 py-1.5 border border-gold/30 rounded-full bg-gold/5">
+                Премиум студия красоты • Усть-Каменогорск
+            </span>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight">
+                Поймай свой момент <br><span class="italic font-normal text-gold">совершенства</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-gray-400 mb-10 font-light">
+                Пространство, где забота о вашей внешности возведена в ранг искусства. Передовые технологии, премиальная косметика и безупречный сервис.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                   class="w-full sm:w-auto px-8 py-4 text-sm font-semibold uppercase tracking-wider text-black bg-gold hover:bg-gold-light transition-all rounded-full shadow-lg shadow-gold/20 text-center">
+                    Записаться на процедуру
+                </a>
+                <a href="#services" 
+                   class="w-full sm:w-auto px-8 py-4 text-sm font-semibold uppercase tracking-wider text-white border border-gray-700 hover:border-gold transition-all rounded-full text-center">
+                    Смотреть прайс
+                </a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mt-20 pt-10 border-t border-dark-border max-w-3xl mx-auto text-left">
+                <div>
+                    <p class="font-serif text-3xl text-gold font-bold">5 лет</p>
+                    <p class="text-xs text-gray-400 mt-1 uppercase tracking-wider">Безупречной работы</p>
+                </div>
+                <div>
+                    <p class="font-serif text-3xl text-gold font-bold">4 000+</p>
+                    <p class="text-xs text-gray-400 mt-1 uppercase tracking-wider">Счастливых клиентов</p>
+                </div>
+                <div class="col-span-2 md:col-span-1">
+                    <p class="font-serif text-3xl text-gold font-bold">100%</p>
+                    <p class="text-xs text-gray-400 mt-1 uppercase tracking-wider">Стерильность и премиум бренды</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Прайс-лист с услугами -->
+    <section id="services" class="py-24 bg-dark-card/50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-gold text-xs font-semibold tracking-[0.2em] uppercase">Инвестиция в себя</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Услуги и цены</h2>
+                <div class="w-12 h-0.5 bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Услуга 1 -->
+                <div class="bg-dark-card border border-dark-border p-6 rounded-2xl flex flex-col justify-between hover:border-gold/50 transition-all">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-semibold">Сложное окрашивание (AirTouch / Шатуш)</h3>
+                            <span class="text-gold font-bold text-lg whitespace-nowrap">от 35 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-4 font-light">Бережное осветление, плавный переход и сохранение качества волос.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-dark-border mt-auto">
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">⏱ 3 – 4 часа</span>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="text-xs font-semibold uppercase tracking-wider text-gold hover:text-white transition-colors flex items-center gap-1">
+                            Записаться <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div class="bg-dark-card border border-dark-border p-6 rounded-2xl flex flex-col justify-between hover:border-gold/50 transition-all">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-semibold">Комбинированный маникюр с покрытием</h3>
+                            <span class="text-gold font-bold text-lg whitespace-nowrap">8 500 ₸</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-4 font-light">Включает снятие, аппаратный/комби маникюр, выравнивание и гель-лак.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-dark-border mt-auto">
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">⏱ 1 час 30 мин</span>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="text-xs font-semibold uppercase tracking-wider text-gold hover:text-white transition-colors flex items-center gap-1">
+                            Записаться <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div class="bg-dark-card border border-dark-border p-6 rounded-2xl flex flex-col justify-between hover:border-gold/50 transition-all">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-semibold">Педикюр Smart с покрытием</h3>
+                            <span class="text-gold font-bold text-lg whitespace-nowrap">11 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-4 font-light">Инновационная техника обработки стоп дисками + покрытие гель-лак.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-dark-border mt-auto">
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">⏱ 1 час 40 мин</span>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="text-xs font-semibold uppercase tracking-wider text-gold hover:text-white transition-colors flex items-center gap-1">
+                            Записаться <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div class="bg-dark-card border border-dark-border p-6 rounded-2xl flex flex-col justify-between hover:border-gold/50 transition-all">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-semibold">Архитектура и ламинирование бровей</h3>
+                            <span class="text-gold font-bold text-lg whitespace-nowrap">7 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-4 font-light">Долговременная укладка, коррекция формы и окрашивание краской/хной.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-dark-border mt-auto">
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">⏱ 1 час</span>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="text-xs font-semibold uppercase tracking-wider text-gold hover:text-white transition-colors flex items-center gap-1">
+                            Записаться <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Услуга 5 -->
+                <div class="bg-dark-card border border-dark-border p-6 rounded-2xl flex flex-col justify-between hover:border-gold/50 transition-all">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-semibold">Наращивание ресниц (Классика / 2D)</h3>
+                            <span class="text-gold font-bold text-lg whitespace-nowrap">9 500 ₸</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-4 font-light">Премиум материалы, анатомическая проработка эффекта без утяжеления.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-dark-border mt-auto">
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">⏱ 2 часа</span>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="text-xs font-semibold uppercase tracking-wider text-gold hover:text-white transition-colors flex items-center gap-1">
+                            Записаться <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Услуга 6 -->
+                <div class="bg-dark-card border border-dark-border p-6 rounded-2xl flex flex-col justify-between hover:border-gold/50 transition-all">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-semibold">Уход за волосами «Счастье для волос»</h3>
+                            <span class="text-gold font-bold text-lg whitespace-nowrap">15 000 ₸</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-4 font-light">Многоступтапенчатая японская реконструкция поврежденных прядей.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-dark-border mt-auto">
+                        <span class="text-xs text-gray-500 uppercase tracking-wider">⏱ 1 час 30 мин</span>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="text-xs font-semibold uppercase tracking-wider text-gold hover:text-white transition-colors flex items-center gap-1">
+                            Записаться <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Карточки мастеров -->
+    <section id="masters" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-gold text-xs font-semibold tracking-[0.2em] uppercase">Эксперты красоты</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Наши мастера</h2>
+                <div class="w-12 h-0.5 bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Мастер 1 -->
+                <div class="bg-dark-card border border-dark-border rounded-2xl overflow-hidden group hover:border-gold/50 transition-all">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600" 
+                             alt="Алина Смирнова" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-gold font-semibold uppercase tracking-wider">Топ-стилист по волосам</span>
+                        <h3 class="font-serif text-xl font-bold mt-1 mb-2">Алина Смирнова</h3>
+                        <p class="text-xs text-gray-400 mb-6 font-light">Опыт работы: 8 лет. Специалист по сложным окрашиваниям и уходовым процедурам.</p>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="block w-full py-3 text-xs font-semibold uppercase tracking-wider text-center text-black bg-gold hover:bg-gold-light transition-all rounded-xl">
+                            Записаться
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Мастер 2 -->
+                <div class="bg-dark-card border border-dark-border rounded-2xl overflow-hidden group hover:border-gold/50 transition-all">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=600" 
+                             alt="Дильназ Каримова" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-gold font-semibold uppercase tracking-wider">Мастер ногтевого сервиса</span>
+                        <h3 class="font-serif text-xl font-bold mt-1 mb-2">Дильназ Каримова</h3>
+                        <p class="text-xs text-gray-400 mb-6 font-light">Опыт работы: 5 лет. Идеальный маникюр, укрепление и трендовые дизайны.</p>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="block w-full py-3 text-xs font-semibold uppercase tracking-wider text-center text-black bg-gold hover:bg-gold-light transition-all rounded-xl">
+                            Записаться
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Мастер 3 -->
+                <div class="bg-dark-card border border-dark-border rounded-2xl overflow-hidden group hover:border-gold/50 transition-all">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=600" 
+                             alt="Елена Власова" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-gold font-semibold uppercase tracking-wider">Бровист-лэшмейкер</span>
+                        <h3 class="font-serif text-xl font-bold mt-1 mb-2">Елена Власова</h3>
+                        <p class="text-xs text-gray-400 mb-6 font-light">Опыт работы: 6 лет. Выразительный взгляд и натуральные брови под ваш тип лица.</p>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="block w-full py-3 text-xs font-semibold uppercase tracking-wider text-center text-black bg-gold hover:bg-gold-light transition-all rounded-xl">
+                            Записаться
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Мастер 4 -->
+                <div class="bg-dark-card border border-dark-border rounded-2xl overflow-hidden group hover:border-gold/50 transition-all">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&q=80&w=600" 
+                             alt="София Мельник" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-gold font-semibold uppercase tracking-wider">Мастер-универсал</span>
+                        <h3 class="font-serif text-xl font-bold mt-1 mb-2">София Мельник</h3>
+                        <p class="text-xs text-gray-400 mb-6 font-light">Опыт работы: 4 года. Мастер по Smart-педикюру и комбинированному маникюру.</p>
+                        <a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" 
+                           class="block w-full py-3 text-xs font-semibold uppercase tracking-wider text-center text-black bg-gold hover:bg-gold-light transition-all rounded-xl">
+                            Записаться
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок отзывов -->
+    <section id="reviews" class="py-24 bg-dark-card/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-gold text-xs font-semibold tracking-[0.2em] uppercase">Доверие клиентов</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Что о нас говорят</h2>
+                <div class="w-12 h-0.5 bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Отзыв 1 -->
+                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold mb-4">
+                            ★★★★★
+                        </div>
+                        <p class="text-sm text-gray-300 font-light mb-6">
+                            «Была у мастера Алины на сложном окрашивании. Результат превзошел все ожидания! Волосы живые, блестящие, переход просто фантастический. Салон очень атмосферный и уютный.»
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-dark-border">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center font-bold text-gold">М</div>
+                        <div>
+                            <p class="text-sm font-semibold">Марина Ж.</p>
+                            <p class="text-xs text-gray-500">Усть-Каменогорск</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 -->
+                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold mb-4">
+                            ★★★★★
+                        </div>
+                        <p class="text-sm text-gray-300 font-light mb-6">
+                            «Хожу к Дильназ на маникюр уже больше года. Скорость, качество и стерильность на высшем уровне. Покрытие держится идеально до следующего визита без сколов.»
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-dark-border">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center font-bold text-gold">А</div>
+                        <div>
+                            <p class="text-sm font-semibold">Айгерим Т.</p>
+                            <p class="text-xs text-gray-500">Усть-Каменогорск</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 -->
+                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-gold mb-4">
+                            ★★★★★
+                        </div>
+                        <p class="text-sm text-gray-300 font-light mb-6">
+                            «Лучший сервис в городе! Очень удобно расплачиваться через Kaspi Red, а уровень кофе и заботы администраторов заставляет чувствовать себя королевой.»
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-dark-border">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center font-bold text-gold">К</div>
+                        <div>
+                            <p class="text-sm font-semibold">Кристина С.</p>
+                            <p class="text-xs text-gray-500">Усть-Каменогорск</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer id="contacts" class="bg-dark border-t border-dark-border pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <div class="md:col-span-2">
+                    <a href="#" class="font-serif text-2xl tracking-wider text-gold font-bold inline-block mb-4">
+                        CARPE DIEM
+                    </a>
+                    <p class="text-sm text-gray-400 font-light max-w-sm mb-6">
+                        Премиальная студия красоты в Усть-Каменогорске. Мы создаем ваш неповторимый стиль каждый день.
+                    </p>
+                    <div class="flex items-center space-x-4 text-xs font-semibold uppercase tracking-wider text-gold">
+                        <span class="px-3 py-1.5 bg-red-600/10 border border-red-600/30 rounded-lg text-red-500">Kaspi Red</span>
+                        <span class="px-3 py-1.5 bg-blue-600/10 border border-blue-600/30 rounded-lg text-blue-400">Kaspi QR</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-lg font-semibold mb-4">Контакты</h4>
+                    <p class="text-sm text-gray-400 mb-2 font-light">г. Усть-Каменогорск, ул. Казахстан, 59</p>
+                    <p class="text-sm text-gray-400 mb-2 font-light">Ежедневно: 09:00 – 20:00</p>
+                    <p class="text-sm text-gold font-medium mt-4">+7 (7232) 61-16-13</p>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-lg font-semibold mb-4">Навигация</h4>
+                    <ul class="space-y-2 text-sm text-gray-400 font-light">
+                        <li><a href="#services" class="hover:text-gold transition-colors">Услуги и цены</a></li>
+                        <li><a href="#masters" class="hover:text-gold transition-colors">Наши мастера</a></li>
+                        <li><a href="#reviews" class="hover:text-gold transition-colors">Отзывы клиентов</a></li>
+                        <li><a href="https://wa.me/77232611613?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Carpe%20Diem" class="hover:text-gold transition-colors">Записаться в WhatsApp</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-dark-border text-center text-xs text-gray-500 font-light flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>&copy; 2026 Carpe Diem Beauty Studio. Все права защищены.</p>
+                <p>Принимаем к оплате Kaspi QR, Kaspi Red, наличные и карты любых банков.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
