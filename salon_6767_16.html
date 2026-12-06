@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пилки — Пространство красоты и ухода в Усть-Каменогорске</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        baseBg: '#F4F5F0',
+                        sage: '#4A6B5D',
+                        sageDark: '#3A554A',
+                        sageLight: '#E8ECE9',
+                        darkText: '#2C302E',
+                        mutedText: '#6A706C',
+                        cardBg: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F4F5F0;
+            color: #2C302E;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-sage selection:text-white">
+
+    <!-- Шапка -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#F4F5F0]/90 backdrop-blur-md border-b border-[#E3E6DE]">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-3xl tracking-wide text-darkText font-semibold">
+                Пилки
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm tracking-widest uppercase text-mutedText">
+                <a href="#services" class="hover:text-sage transition-colors">Услуги</a>
+                <a href="#about" class="hover:text-sage transition-colors">О нас</a>
+                <a href="#quiz" class="hover:text-sage transition-colors">Запись</a>
+                <a href="#reviews" class="hover:text-sage transition-colors">Отзывы</a>
+            </div>
+            <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20записаться%20в%20«Пилки»" target="_blank" rel="noopener noreferrer" 
+               class="bg-sage text-white px-6 py-2.5 rounded-full text-sm font-medium tracking-wide transition-all duration-300 hover:bg-sageDark shadow-sm">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="pt-36 pb-24 md:pt-48 md:pb-36 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block text-xs uppercase tracking-[0.25em] text-sage bg-sageLight px-4 py-1.5 rounded-full mb-6 font-medium">
+                ust-kamenogorsk · салон красоты
+            </span>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl font-normal leading-[1.1] mb-8 text-darkText">
+                Эстетика в каждой детали
+            </h1>
+            <p class="text-lg md:text-xl text-mutedText max-w-2xl mx-auto font-light leading-relaxed mb-12">
+                Пространство скандинавского уюта и безупречного сервиса. Мы создаем ваш идеальный образ, сохраняя естественную красоту и здоровье.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto bg-sage text-white px-8 py-4 rounded-full text-base font-medium transition-all duration-300 hover:bg-sageDark shadow-sm">
+                    Выбрать услугу
+                </a>
+                <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20получить%20консультацию." target="_blank" rel="noopener noreferrer" 
+                   class="w-full sm:w-auto bg-transparent border border-sage text-sage px-8 py-4 rounded-full text-base font-medium transition-all duration-300 hover:bg-sageLight">
+                    Связаться с нами
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества (Почему выбирают нас) -->
+    <section id="about" class="py-24 px-6 bg-white/50 border-y border-[#E3E6DE]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4 text-darkText">Почему выбирают нас</h2>
+                <p class="text-mutedText font-light">Стандарты качества, на которых строится доверие</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Факти 1 -->
+                <div class="bg-cardBg p-8 rounded-2xl border border-[#E3E6DE] transition-transform duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-full bg-sageLight flex items-center justify-center text-sage mb-6 font-serif text-xl">01</div>
+                    <h3 class="font-serif text-2xl mb-3 text-darkText">Строгая стерильность</h3>
+                    <p class="text-mutedText text-sm font-light leading-relaxed">Медицинская стерилизация инструментов, крафт-пакеты вскрываются исключительно при вас.</p>
+                </div>
+                <!-- Факты 2 -->
+                <div class="bg-cardBg p-8 rounded-2xl border border-[#E3E6DE] transition-transform duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-full bg-sageLight flex items-center justify-center text-sage mb-6 font-serif text-xl">02</div>
+                    <h3 class="font-serif text-2xl mb-3 text-darkText">Премиум-материалы</h3>
+                    <p class="text-mutedText text-sm font-light leading-relaxed">Используем безопасные составы и люксовые бренды косметики для долговечного результата.</p>
+                </div>
+                <!-- Факты 3 -->
+                <div class="bg-cardBg p-8 rounded-2xl border border-[#E3E6DE] transition-transform duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-full bg-sageLight flex items-center justify-center text-sage mb-6 font-serif text-xl">03</div>
+                    <h3 class="font-serif text-2xl mb-3 text-darkText">Индивидуальный подход</h3>
+                    <p class="text-mutedText text-sm font-light leading-relaxed">Подбираем форму, цвет и уход под ваш тип внешности, образ жизни и личные пожелания.</p>
+                </div>
+                <!-- Факты 4 -->
+                <div class="bg-cardBg p-8 rounded-2xl border border-[#E3E6DE] transition-transform duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-full bg-sageLight flex items-center justify-center text-sage mb-6 font-serif text-xl">04</div>
+                    <h3 class="font-serif text-2xl mb-3 text-darkText">Удобная оплата</h3>
+                    <p class="text-mutedText text-sm font-light leading-relaxed">Быстрый расчет через Kaspi QR, а также возможность покупки услуг и косметики в Kaspi Red.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные услуги -->
+    <section id="services" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4 text-darkText">Популярные услуги</h2>
+                <p class="text-mutedText font-light">Выберите направление для совершенствования вашего образа</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Карточка 1 -->
+                <div class="bg-cardBg rounded-3xl p-8 border border-[#E3E6DE] flex flex-col justify-between transition-all duration-300 hover:shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs uppercase tracking-widest text-sage font-medium">Ногти</span>
+                            <span class="font-serif text-2xl text-darkText">от 6 000 ₸</span>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-3 text-darkText">Маникюр с покрытием</h3>
+                        <p class="text-mutedText text-sm font-light leading-relaxed mb-8">Идеальный чистый маникюр, укрепление ногтевой пластины и стойкое покрытие премиальными гелями.</p>
+                    </div>
+                    <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Пилки»" target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-sageLight text-sage text-center py-3.5 rounded-full text-sm font-medium transition-colors hover:bg-sage hover:text-white">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="bg-cardBg rounded-3xl p-8 border border-[#E3E6DE] flex flex-col justify-between transition-all duration-300 hover:shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs uppercase tracking-widest text-sage font-medium">Волосы</span>
+                            <span class="font-serif text-2xl text-darkText">от 12 000 ₸</span>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-3 text-darkText">Уход и восстановление</h3>
+                        <p class="text-mutedText text-sm font-light leading-relaxed mb-8">Глубокое питание, разглаживание и возвращение ослепительного блеска поврежденным волосам.</p>
+                    </div>
+                    <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Пилки»" target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-sageLight text-sage text-center py-3.5 rounded-full text-sm font-medium transition-colors hover:bg-sage hover:text-white">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="bg-cardBg rounded-3xl p-8 border border-[#E3E6DE] flex flex-col justify-between transition-all duration-300 hover:shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs uppercase tracking-widest text-sage font-medium">Брови и ресницы</span>
+                            <span class="font-serif text-2xl text-darkText">от 6 000 ₸</span>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-3 text-darkText">Архитектура бровей</h3>
+                        <p class="text-mutedText text-sm font-light leading-relaxed mb-8">Моделирование идеальной формы, гармоничное окрашивание и долговременная укладка волосков.</p>
+                    </div>
+                    <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Пилки»" target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-sageLight text-sage text-center py-3.5 rounded-full text-sm font-medium transition-colors hover:bg-sage hover:text-white">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="bg-cardBg rounded-3xl p-8 border border-[#E3E6DE] flex flex-col justify-between transition-all duration-300 hover:shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs uppercase tracking-widest text-sage font-medium">Косметология</span>
+                            <span class="font-serif text-2xl text-darkText">от 12 000 ₸</span>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-3 text-darkText">Уход за лицом</h3>
+                        <p class="text-mutedText text-sm font-light leading-relaxed mb-8">Бережное очищение, увлажнение и программы сияния кожи для здорового и отдохнувшего вида.</p>
+                    </div>
+                    <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Пилки»" target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-sageLight text-sage text-center py-3.5 rounded-full text-sm font-medium transition-colors hover:bg-sage hover:text-white">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="bg-cardBg rounded-3xl p-8 border border-[#E3E6DE] flex flex-col justify-between transition-all duration-300 hover:shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs uppercase tracking-widest text-sage font-medium">Ногти</span>
+                            <span class="font-serif text-2xl text-darkText">от 6 000 ₸</span>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-3 text-darkText">Педикюр эстетический</h3>
+                        <p class="text-mutedText text-sm font-light leading-relaxed mb-8">Профессиональный уход за стопами и ногтями с использованием безопасных размягчающих средств.</p>
+                    </div>
+                    <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Пилки»" target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-sageLight text-sage text-center py-3.5 rounded-full text-sm font-medium transition-colors hover:bg-sage hover:text-white">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="bg-cardBg rounded-3xl p-8 border border-[#E3E6DE] flex flex-col justify-between transition-all duration-300 hover:shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs uppercase tracking-widest text-sage font-medium">Ресницы</span>
+                            <span class="font-serif text-2xl text-darkText">от 12 000 ₸</span>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-3 text-darkText">Ламинирование ресниц</h3>
+                        <p class="text-mutedText text-sm font-light leading-relaxed mb-8">Выразительный изгиб, насыщение цветом и уход кератином для вашей естественной длины.</p>
+                    </div>
+                    <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Пилки»" target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-sageLight text-sage text-center py-3.5 rounded-full text-sm font-medium transition-colors hover:bg-sage hover:text-white">
+                        Рассчитать стоимость
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивный мини-блок (Быстрый подбор и запись) -->
+    <section id="quiz" class="py-24 px-6 bg-white/50 border-y border-[#E3E6DE]">
+        <div class="max-w-4xl mx-auto bg-cardBg rounded-3xl p-8 md:p-12 border border-[#E3E6DE] shadow-sm">
+            <div class="text-center max-w-xl mx-auto mb-10">
+                <span class="text-xs uppercase tracking-widest text-sage font-medium mb-3 block">Быстрая запись</span>
+                <h2 class="font-serif text-3xl md:text-4xl mb-3 text-darkText">Найдите своё направление</h2>
+                <p class="text-mutedText text-sm font-light">Выберите интересующую сферу и перейдите в чат для подбора времени</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Волосы" class="peer sr-only" checked>
+                    <div class="p-4 text-center rounded-2xl border border-[#E3E6DE] peer-checked:border-sage peer-checked:bg-sageLight transition-all text-sm font-medium text-darkText">
+                        Волосы
+                    </div>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Ногти" class="peer sr-only">
+                    <div class="p-4 text-center rounded-2xl border border-[#E3E6DE] peer-checked:border-sage peer-checked:bg-sageLight transition-all text-sm font-medium text-darkText">
+                        Ногти
+                    </div>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Ресницы и брови" class="peer sr-only">
+                    <div class="p-4 text-center rounded-2xl border border-[#E3E6DE] peer-checked:border-sage peer-checked:bg-sageLight transition-all text-sm font-medium text-darkText">
+                        Брови и ресницы
+                    </div>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="direction" value="Косметология" class="peer sr-only">
+                    <div class="p-4 text-center rounded-2xl border border-[#E3E6DE] peer-checked:border-sage peer-checked:bg-sageLight transition-all text-sm font-medium text-darkText">
+                        Косметология
+                    </div>
+                </label>
+            </div>
+
+            <div class="text-center">
+                <a id="quizBtn" href="https://wa.me/77764126767?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" rel="noopener noreferrer"
+                   class="inline-block w-full sm:w-auto bg-sage text-white px-10 py-4 rounded-full text-base font-medium transition-all duration-300 hover:bg-sageDark shadow-sm">
+                    Узнать свободные окошки в WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4 text-darkText">Отзывы гостей</h2>
+                <p class="text-mutedText font-light">То, что говорят о нас те, кто уже доверил нам свою красоту</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Отзыв 1 -->
+                <div class="bg-cardBg p-8 rounded-3xl border border-[#E3E6DE] flex flex-col justify-between">
+                    <p class="text-mutedText text-sm font-light leading-relaxed mb-8 italic">
+                        «Потрясающая атмосфера! Очень спокойный интерьер, вежливые мастера и безупречная стерильность. Делала маникюр — держится идеально уже больше трех недель без единого скола.»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-xl text-darkText">Алина</h4>
+                        <span class="text-xs text-mutedText uppercase tracking-wider">Усть-Каменогорск</span>
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 -->
+                <div class="bg-cardBg p-8 rounded-3xl border border-[#E3E6DE] flex flex-col justify-between">
+                    <p class="text-mutedText text-sm font-light leading-relaxed mb-8 italic">
+                        «Наконец-то нашла салон, где понимают концепцию естественности. Брови получились именно такими, как я хотела — аккуратными и гармоничными. Отдельное спасибо за сервис и Kaspi Red.»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-xl text-darkText">Динара</h4>
+                        <span class="text-xs text-mutedText uppercase tracking-wider">Усть-Каменогорск</span>
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 -->
+                <div class="bg-cardBg p-8 rounded-3xl border border-[#E3E6DE] flex flex-col justify-between">
+                    <p class="text-mutedText text-sm font-light leading-relaxed mb-8 italic">
+                        «Приходила на уход для волос. Сервис на высоте, угостили вкусным чаем, мастер дала подробные рекомендации по домашнему уходу. Обязательно вернусь снова!»
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-xl text-darkText">Екатерина</h4>
+                        <span class="text-xs text-mutedText uppercase tracking-wider">Усть-Каменогорск</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="bg-cardBg border-t border-[#E3E6DE] py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div>
+                <a href="#" class="font-serif text-3xl tracking-wide text-darkText font-semibold block mb-2">
+                    Пилки
+                </a>
+                <p class="text-mutedText text-sm font-light">
+                    г. ust-kamenogorsk · Пространство эстетики и ухода
+                </p>
+            </div>
+            
+            <div class="flex items-center space-x-6 text-sm text-mutedText">
+                <span>Kaspi QR / Kaspi Red</span>
+                <span>·</span>
+                <span>Ежедневно с 10:00 до 20:00</span>
+            </div>
+
+            <div>
+                <a href="https://wa.me/77764126767?text=Здравствуйте!%20Хочу%20записаться%20в%20«Пилки»" target="_blank" rel="noopener noreferrer" 
+                   class="bg-sage text-white px-8 py-3.5 rounded-full text-sm font-medium transition-all duration-300 hover:bg-sageDark shadow-sm inline-block">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт для обновления ссылки в зависимости от выбранного радио-кнопки -->
+    <script>
+        const radios = document.querySelectorAll('input[name="direction"]');
+        const quizBtn = document.getElementById('quizBtn');
+
+        radios.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                const selectedValue = e.target.value;
+                const encodedText = encodeURIComponent(`Здравствуйте! Подскажите пожалуйста свободные окошки на ${selectedValue}.`);
+                quizBtn.href = `https://wa.me/77764126767?text=${encodedText}`;
+            });
+        });
+    </script>
+</body>
+</html>
