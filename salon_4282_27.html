@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oktyabryatova_studio — Премиальная студия красоты в Усть-Каменогорске</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#F5F2EB',
+                        'ivory-dark': '#EBE5D8',
+                        emerald: {
+                            DEFAULT: '#1B4332',
+                            dark: '#122E22',
+                            light: '#2D6A4F'
+                        },
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#E6C55C',
+                            dark: '#AA8C2C'
+                        },
+                        charcoal: '#2C2C2C'
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #F5F2EB;
+            color: #2C2C2C;
+            font-family: 'Montserrat', sans-serif;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-border {
+            border: 1px solid #D4AF37;
+        }
+        .gold-border-t {
+            border-top: 1px solid #D4AF37;
+        }
+        .gold-border-b {
+            border-bottom: 1px solid #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-charcoal antialiased selection:bg-emerald selection:text-ivory">
+
+    <!-- Навигация -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-ivory/90 backdrop-blur-md gold-border-b">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-xl md:text-2xl tracking-wider text-emerald uppercase font-semibold">
+                Oktyabryatova<span class="text-gold">.</span>studio
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm tracking-widest uppercase font-medium">
+                <a href="#about" class="hover:text-gold transition-colors duration-300">О студии</a>
+                <a href="#services" class="hover:text-gold transition-colors duration-300">Услуги</a>
+                <a href="#advantages" class="hover:text-gold transition-colors duration-300">Преимущества</a>
+                <a href="#booking" class="hover:text-gold transition-colors duration-300">Запись</a>
+                <a href="#reviews" class="hover:text-gold transition-colors duration-300">Отзывы</a>
+            </nav>
+            <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20записаться%20в%20«Oktyabryatova_studio»" target="_blank" class="hidden sm:inline-block px-5 py-2.5 text-xs tracking-widest uppercase text-emerald gold-border hover:bg-emerald hover:text-ivory transition-all duration-500">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-5 pointer-events-none bg-[radial-gradient(#1B4332_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10 py-20">
+            <p class="text-xs md:text-sm uppercase tracking-[0.3em] text-gold mb-6 font-semibold">Усть-Каменогорск • Тихая роскошь</p>
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl text-emerald font-normal leading-tight mb-8">
+                Искусство вашей естественной красоты
+            </h1>
+            <p class="text-base sm:text-lg text-charcoal/80 max-w-2xl mx-auto font-light mb-12 leading-relaxed">
+                Пространство эстетики, где безупречный сервис встречается с абсолютным качеством. Индивидуальный подход к каждому образу.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-emerald text-ivory text-xs tracking-[0.2em] uppercase transition-all duration-500 hover:bg-emerald-dark gold-border">
+                    Посмотреть услуги
+                </a>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20получить%20консультацию%20в%20«Oktyabryatova_studio»" target="_blank" class="w-full sm:w-auto px-8 py-4 text-emerald text-xs tracking-[0.2em] uppercase gold-border transition-all duration-500 hover:bg-emerald hover:text-ivory">
+                    Связаться с нами
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="py-24 px-6 bg-ivory-dark/40 gold-border-t gold-border-b">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold block mb-3">Философия бренда</span>
+                <h2 class="font-serif text-3xl md:text-4xl text-emerald mb-6">Безупречность в каждой детали</h2>
+                <p class="text-charcoal/80 font-light leading-relaxed mb-6">
+                    Oktyabryatova_studio — это не просто бьюти-пространство, это закрытый клуб для тех, кто ценит свое время, статус и безукоризненный результат. Мы создали атмосферу спокойствия и умиротворения, где вы можете расслабиться и довериться профессионалам высочайшего уровня.
+                </p>
+                <p class="text-charcoal/80 font-light leading-relaxed">
+                    Мы используем только премиальные материалы мировых брендов, гарантирующие безопасность, стойкость и эстетическое удовольствие от каждого прикосновения.
+                </p>
+            </div>
+            <div class="relative">
+                <div class="aspect-[4/5] gold-border p-3 bg-ivory">
+                    <div class="w-full h-full bg-emerald/10 flex items-center justify-center text-center p-8">
+                        <div>
+                            <p class="font-serif text-5xl text-emerald mb-2">100%</p>
+                            <p class="text-xs uppercase tracking-widest text-gold font-medium">Качество и безопасность</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные услуги -->
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold block mb-3">Прейскурант</span>
+            <h2 class="font-serif text-3xl md:text-4xl text-emerald mb-4">Популярные услуги</h2>
+            <p class="text-charcoal/70 font-light">Выберите направление, чтобы узнать точную стоимость и записаться на преображение.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Карточка 1 -->
+            <div class="bg-ivory-dark/30 gold-border p-8 flex flex-col justify-between transition-all duration-500 hover:shadow-xl">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl text-emerald">Премиальный уход за волосами</h3>
+                        <span class="text-gold font-serif text-lg">от 6 000 ₸</span>
+                    </div>
+                    <p class="text-charcoal/70 font-light text-sm leading-relaxed mb-6">
+                        Глубокое восстановление, реконструкция структуры и ослепительный зеркальный блеск ваших локонов.
+                    </p>
+                </div>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Oktyabryatova_studio»" target="_blank" class="w-full py-3 text-center text-xs tracking-widest uppercase text-emerald gold-border hover:bg-emerald hover:text-ivory transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="bg-ivory-dark/30 gold-border p-8 flex flex-col justify-between transition-all duration-500 hover:shadow-xl">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl text-emerald">Архитектура бровей</h3>
+                        <span class="text-gold font-serif text-lg">от 6 000 ₸</span>
+                    </div>
+                    <p class="text-charcoal/70 font-light text-sm leading-relaxed mb-6">
+                        Идеальная форма, гармонично подчеркивающая черты лица, стойкое окрашивание и долговременная укладка.
+                    </p>
+                </div>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Oktyabryatova_studio»" target="_blank" class="w-full py-3 text-center text-xs tracking-widest uppercase text-emerald gold-border hover:bg-emerald hover:text-ivory transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="bg-ivory-dark/30 gold-border p-8 flex flex-col justify-between transition-all duration-500 hover:shadow-xl">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl text-emerald">Маникюр с покрытием</h3>
+                        <span class="text-gold font-serif text-lg">от 8 000 ₸</span>
+                    </div>
+                    <p class="text-charcoal/70 font-light text-sm leading-relaxed mb-6">
+                        Безупречный комбинированный маникюр, укрепление ногтевой пластины и эстетичное покрытие премиум-гелями.
+                    </p>
+                </div>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Oktyabryatova_studio»" target="_blank" class="w-full py-3 text-center text-xs tracking-widest uppercase text-emerald gold-border hover:bg-emerald hover:text-ivory transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Карточка 4 -->
+            <div class="bg-ivory-dark/30 gold-border p-8 flex flex-col justify-between transition-all duration-500 hover:shadow-xl">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl text-emerald">Ламинирование ресниц</h3>
+                        <span class="text-gold font-serif text-lg">от 10 000 ₸</span>
+                    </div>
+                    <p class="text-charcoal/70 font-light text-sm leading-relaxed mb-6">Абсолютный изгиб, питание натуральных ресниц кератином и визуальное удлинение для выразительного взгляда.</p>
+                </div>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Oktyabryatova_studio»" target="_blank" class="w-full py-3 text-center text-xs tracking-widest uppercase text-emerald gold-border hover:bg-emerald hover:text-ivory transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Карточка 5 -->
+            <div class="bg-ivory-dark/30 gold-border p-8 flex flex-col justify-between transition-all duration-500 hover:shadow-xl">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl text-emerald">Эстетическая косметология</h3>
+                        <span class="text-gold font-serif text-lg">от 12 000 ₸</span>
+                    </div>
+                    <p class="text-charcoal/70 font-light text-sm leading-relaxed mb-6">Профессиональные уходовые программы, пилинги и глубокое увлажнение для сияния и здоровья вашей кожи.</p>
+                </div>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Oktyabryatova_studio»" target="_blank" class="w-full py-3 text-center text-xs tracking-widest uppercase text-emerald gold-border hover:bg-emerald hover:text-ivory transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+
+            <!-- Карточка 6 -->
+            <div class="bg-ivory-dark/30 gold-border p-8 flex flex-col justify-between transition-all duration-500 hover:shadow-xl">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-serif text-xl text-emerald">Сложное окрашивание волос</h3>
+                        <span class="text-gold font-serif text-lg">от 25 000 ₸</span>
+                    </div>
+                    <p class="text-charcoal/70 font-light text-sm leading-relaxed mb-6">AirTouch, шатуш или балаяж с сохранением качества волос и созданием благородных переливов цвета.</p>
+                </div>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20услуги%20в%20«Oktyabryatova_studio»" target="_blank" class="w-full py-3 text-center text-xs tracking-widest uppercase text-emerald gold-border hover:bg-emerald hover:text-ivory transition-all duration-300">
+                    Рассчитать стоимость
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Почему выбирают нас -->
+    <section id="advantages" class="py-24 px-6 bg-emerald text-ivory">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold block mb-3">Наши стандарты</span>
+                <h2 class="font-serif text-3xl md:text-4xl mb-4">Почему выбирают нас</h2>
+                <p class="text-ivory/80 font-light">Мы объединили бескомпромиссное качество, сервис и заботу о вашем комфорте.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Факт 1 -->
+                <div class="p-8 border border-gold/30 bg-emerald-dark/40">
+                    <span class="text-gold font-serif text-3xl block mb-4">01</span>
+                    <h3 class="font-serif text-xl mb-3 text-ivory">Строгая стерильность</h3>
+                    <p class="text-ivory/70 font-light text-sm leading-relaxed">Медицинская стерилизация инструментов, однократные расходные материалы и безупречная чистота.</p>
+                </div>
+
+                <!-- Факт 2 -->
+                <div class="p-8 border border-gold/30 bg-emerald-dark/40">
+                    <span class="text-gold font-serif text-3xl block mb-4">02</span>
+                    <h3 class="font-serif text-xl mb-3 text-ivory">Премиум-материалы</h3>
+                    <p class="text-ivory/70 font-light text-sm leading-relaxed">Работаем исключительно с сертифицированной люкс-косметикой мировых брендов.</p>
+                </div>
+
+                <!-- Факт 3 -->
+                <div class="p-8 border border-gold/30 bg-emerald-dark/40">
+                    <span class="text-gold font-serif text-3xl block mb-4">03</span>
+                    <h3 class="font-serif text-xl mb-3 text-ivory">Индивидуальный подбор</h3>
+                    <p class="text-ivory/70 font-light text-sm leading-relaxed">Детальная консультация и разработка концепции преображения под ваш уникальный стиль.</p>
+                </div>
+
+                <!-- Факт 4 -->
+                <div class="p-8 border border-gold/30 bg-emerald-dark/40">
+                    <span class="text-gold font-serif text-3xl block mb-4">04</span>
+                    <h3 class="font-serif text-xl mb-3 text-ivory">Удобная оплата</h3>
+                    <p class="text-ivory/70 font-light text-sm leading-relaxed">Быстрый расчет через Kaspi QR или покупка услуг в рассрочку с Kaspi Red.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивный мини-блок записи -->
+    <section id="booking" class="py-24 px-6 max-w-4xl mx-auto text-center">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold block mb-3">Экспресс-связь</span>
+        <h2 class="font-serif text-3xl md:text-4xl text-emerald mb-4">Быстрый подбор и запись</h2>
+        <p class="text-charcoal/70 font-light mb-12">Выберите интересующее направление, чтобы узнать свободные окошки в WhatsApp.</p>
+
+        <div class="bg-ivory-dark/40 gold-border p-8 md:p-12">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                <button type="button" onclick="selectCategory('Волосы')" class="category-btn p-4 gold-border text-xs uppercase tracking-wider text-emerald transition-all duration-300 hover:bg-emerald hover:text-ivory font-medium bg-ivory">Волосы</button>
+                <button type="button" onclick="selectCategory('Ногти')" class="category-btn p-4 gold-border text-xs uppercase tracking-wider text-emerald transition-all duration-300 hover:bg-emerald hover:text-ivory font-medium bg-ivory">Ногти</button>
+                <button type="button" onclick="selectCategory('Ресницы и брови')" class="category-btn p-4 gold-border text-xs uppercase tracking-wider text-emerald transition-all duration-300 hover:bg-emerald hover:text-ivory font-medium bg-ivory">Ресницы и брови</button>
+                <button type="button" onclick="selectCategory('Косметология')" class="category-btn p-4 gold-border text-xs uppercase tracking-wider text-emerald transition-all duration-300 hover:bg-emerald hover:text-ivory font-medium bg-ivory">Косметология</button>
+            </div>
+
+            <div id="selected-service-text" class="text-sm text-charcoal/80 mb-8 font-light italic">
+                Направление не выбрано. Нажмите на любую категорию выше.
+            </div>
+
+            <a id="whatsapp-link" href="https://wa.me/77071164282?text=Здравствуйте!%20Подскажите%20пожалуйста%20свободные%20окошки%20на%20консультацию." target="_blank" class="inline-block px-10 py-4 bg-emerald text-ivory text-xs tracking-[0.2em] uppercase transition-all duration-500 hover:bg-emerald-dark gold-border">
+                Узнать свободные окошки в WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Блок отзывов -->
+    <section id="reviews" class="py-24 px-6 bg-ivory-dark/30 gold-border-t">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold block mb-3">Репутация</span>
+                <h2 class="font-serif text-3xl md:text-4xl text-emerald mb-4">Отзывы клиентов</h2>
+                <p class="text-charcoal/70 font-light">Искренние слова благодарности от посетительниц нашей студии.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Отзыв 1 -->
+                <div class="bg-ivory gold-border p-8 flex flex-col justify-between">
+                    <p class="text-charcoal/80 font-light text-sm leading-relaxed mb-6 italic">
+                        «Потрясающее место! Уютная атмосфера тихой роскоши, где чувствуешь себя особенной. Делала сложное окрашивание волос — результат превзошел все ожидания. Волосы живые, блестящие, цвет благородный.»
+                    </p>
+                    <div>
+                        <p class="font-serif text-emerald font-semibold">Алина С.</p>
+                        <p class="text-xs text-gold uppercase tracking-widest mt-1">Усть-Каменогорск</p>
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 -->
+                <div class="bg-ivory gold-border p-8 flex flex-col justify-between">
+                    <p class="text-charcoal/80 font-light text-sm leading-relaxed mb-6 italic">
+                        «Хожу в Oktyabryatova_studio на маникюр и брови. Всегда безупречная стерильность и потрясающий сервис. Отдельное спасибо за удобство оплаты через Kaspi Red — это огромный плюс.»
+                    </p>
+                    <div>
+                        <p class="font-serif text-emerald font-semibold">Динара К.</p>
+                        <p class="text-xs text-gold uppercase tracking-widest mt-1">Усть-Каменогорск</p>
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 -->
+                <div class="bg-ivory gold-border p-8 flex flex-col justify-between">
+                    <p class="text-charcoal/80 font-light text-sm leading-relaxed mb-6 italic">
+                        «Идеальная студия. Мастера — профессионалы своего дела, которые слышат клиента и делают всё очень бережно. Обязательно вернусь на косметологические уходы!»
+                    </p>
+                    <div>
+                        <p class="font-serif text-emerald font-semibold">Екатерина М.</p>
+                        <p class="text-xs text-gold uppercase tracking-widest mt-1">Усть-Каменогорск</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="bg-emerald text-ivory py-16 px-6 gold-border-t">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+            <div>
+                <a href="#" class="font-serif text-2xl tracking-wider text-ivory uppercase font-semibold block mb-2">
+                    Oktyabryatova<span class="text-gold">.</span>studio
+                </a>
+                <p class="text-xs uppercase tracking-[0.2em] text-gold font-medium">ust-kamenogorsk</p>
+            </div>
+
+            <div class="text-xs tracking-widest uppercase text-ivory/70 font-light">
+                Премиальное пространство красоты и эстетики
+            </div>
+
+            <div>
+                <a href="https://wa.me/77071164282?text=Здравствуйте!%20Хочу%20записаться%20в%20«Oktyabryatova_studio»" target="_blank" class="inline-block px-6 py-3 bg-gold text-emerald font-semibold text-xs tracking-widest uppercase transition-all duration-500 hover:bg-gold-light">
+                    Написать в WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-ivory/10 text-center text-xs text-ivory/50 font-light">
+            &copy; 2024 Oktyabryatova_studio. Все права защищены.
+        </div>
+    </footer>
+
+    <!-- Скрипт для интерактивного выбора направления -->
+    <script>
+        function selectCategory(categoryName) {
+            // Убираем активный класс со всех кнопок
+            const buttons = document.querySelectorAll('.category-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-emerald', 'text-ivory');
+                btn.classList.add('bg-ivory', 'text-emerald');
+            });
+
+            // Находим нажатую кнопку и подсвечиваем её
+            const clickedBtn = Array.from(buttons).find(btn => btn.textContent.trim() === categoryName);
+            if (clickedBtn) {
+                clickedBtn.classList.remove('bg-ivory', 'text-emerald');
+                clickedBtn.classList.add('bg-emerald', 'text-ivory');
+            }
+
+            // Обновляем текст и ссылку WhatsApp
+            const textBlock = document.getElementById('selected-service-text');
+            const whatsAppBtn = document.getElementById('whatsapp-link');
+
+            textBlock.textContent = `Вы выбрали направление: «${categoryName}». Нажмите кнопку ниже, чтобы узнать свободные окошки.`;
+            
+            const encodedText = encodeURIComponent(`Здравствуйте! Подскажите пожалуйста свободные окошки по направлению: «${categoryName}».`);
+            whatsAppBtn.href = `https://wa.me/77071164282?text=${encodedText}`;
+        }
+    </script>
+</body>
+</html>
